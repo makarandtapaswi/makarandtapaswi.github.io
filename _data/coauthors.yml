@@ -1,34 +1,245 @@
-"adams":
-  - firstname: ["Edwin", "E.", "E. P.", "Edwin Plimpton"]
-    url: https://en.wikipedia.org/wiki/Edwin_Plimpton_Adams
 
-"podolsky":
-  - firstname: ["Boris", "B.", "B. Y.", "Boris Yakovlevich"]
-    url: https://en.wikipedia.org/wiki/Boris_Podolsky
+"aimen":
+  - firstname: ["Aroof"]
+    url: https://www.linkedin.com/in/aroof-aimen-44b410a9/
 
-"rosen":
-  - firstname: ["Nathan", "N."]
-    url: https://en.wikipedia.org/wiki/Nathan_Rosen
+"al-halah":
+  - firstname: ["Ziad"]
+    url: https://www.cs.utexas.edu/~ziad/
 
-"bach":
-  - firstname: ["Johann Sebastian", "J. S."]
-    url: https://en.wikipedia.org/wiki/Johann_Sebastian_Bach
+"alayrac":
+  - firstname: ["Jean-Baptiste"]
+    url: https://www.jbalayrac.com/
 
-  - firstname: ["Carl Philipp Emanuel", "C. P. E."]
-    url: https://en.wikipedia.org/wiki/Carl_Philipp_Emanuel_Bach
+"alluri":
+  - firstname: ["Vinoo"]
+    url: https://www.vinooalluri.com/
 
-"przibram":
-  - firstname: ["Karl"]
-    url: https://link.springer.com/article/10.1007/s00016-019-00242-z
+"baeuml":
+  - firstname: ["Martin"]
+    url: https://scholar.google.com/citations?user=fj3z0DAAAAAJ
 
-"schrodinger":
-  - firstname: ["Erwin"]
-    url: https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger
+"bagad":
+  - firstname: ["Piyush"]
+    url: https://bpiyush.github.io/
 
-"lorentz":
-  - firstname: ["Hendrik Antoon"]
-    url: https://en.wikipedia.org/wiki/Hendrik_Lorentz
+"balasubramanian":
+  - firstname: ["Vineeth N"]
+    url: https://www.iith.ac.in/~vineethnb/
 
-"planck":
-  - firstname: ["Max"]
-    url: https://en.wikipedia.org/wiki/Max_Planck
+"bredin":
+  - firstname: ["Hervé"]
+    url: https://herve.niderb.fr/fastpages/
+
+"castrejon":
+  - firstname: ["Lluis"]
+    url: https://lluiscastrejonsubira.github.io/
+
+"chen":
+  - firstname: ["Shizhe"]
+    url: https://cshizhe.github.io/
+
+"desanur":
+  - firstname: ["Naveen Reddy"]
+    url: https://dnaveenr.github.io/
+
+"ekenel":
+  - firstname: ["Hazım Kemal", "Hazim"]
+    url: https://web.itu.edu.tr/ekenel/
+
+"fidler":
+  - firstname: ["Sanja"]
+    url: http://www.cs.toronto.edu/~fidler/
+
+"gandhi":
+  - firstname: ["Vineet"]
+    url: https://faculty.iiit.ac.in/~vgandhi/
+
+"gaur":
+  - firstname: ["Manu"]
+    url: https://manugaurdl.github.io/
+
+"gautam":
+  - firstname: ["Pratyaksh"]
+    url: https://hi-im-buggy.github.io/
+
+"ghaleb":
+  - firstname: ["Esam"]
+    url: https://esamghaleb.github.io/
+
+"guhur":
+  - firstname: ["Pierre-Louis"]
+    url: https://scholar.google.com/citations?user=mkdVWLwAAAAJ
+
+"gupta":
+  - firstname: ["Anchit"]
+    url: https://www.linkedin.com/in/anchit-gupta-b4072a169
+
+  - firstname: ["Varun"]
+    url: https://varungupta31.github.io/
+
+"haurilet":
+  - firstname: ["Monica-Laura"]
+    url: https://cvhci.anthropomatik.kit.edu/~mhaurile/
+
+"jawahar":
+  - firstname: ["C V"]
+    url: https://scholar.google.com/citations?user=U9dH-DoAAAAJ
+
+"khan":
+  - firstname: ["Zeeshan"]
+    url: https://zeeshank95.github.io/
+
+"khandelwal":
+  - firstname: ["Eshika"]
+    url: https://esh04.github.io/
+
+  - firstname: ["Yash"]
+    url: https://www.linkedin.com/in/yash12khandelwal
+
+"kim":
+  - firstname: ["Seung Wook"]
+    url: https://seung-kim.github.io/seungkim/
+
+"krishnan":
+  - firstname: ["Narayanan C"]
+    url: https://iitpkd.ac.in/people/ckn
+
+"kukleva":
+  - firstname: ["Anna"]
+    url: https://annusha.github.io/
+
+"kumar":
+  - firstname: ["Prajneya"]
+    url: https://github.com/prajneya
+
+  - firstname: ["Vijay"]
+    url: https://www.linkedin.com/in/vijay01/
+
+"laptev":
+  - firstname: ["Ivan"]
+    url: https://www.di.ens.fr/~laptev/
+
+"law":
+  - firstname: ["Marc", "Marc T."]
+    url: http://www.cs.toronto.edu/~law/
+
+"liao":
+  - firstname: ["Renjie"]
+    url: http://www.cs.toronto.edu/~rjliao/
+
+"manikantan":
+  - firstname: ["Kawshik"]
+    url: https://kawshikmanikantan.github.io/
+
+"miech":
+  - firstname: ["Antoine"]
+    url: https://www.di.ens.fr/~miech/
+
+"petrik":
+  - firstname: ["Vladimir"]
+    url: https://petrikvladimir.github.io/
+
+"qureshi":
+  - firstname: ["Mohammad Nomaan"]
+    url: https://qureshinomaan.github.io/
+
+"raajesh":
+  - firstname: ["Haran"]
+    url: https://haran71.github.io/
+
+"saravanan":
+  - firstname: ["Darshana"]
+    url: https://www.linkedin.com/in/darshana1406
+
+"sarfraz":
+  - firstname: ["Saquib", "M. Saquib"]
+    url: https://sites.google.com/site/saquibsarfraz/
+
+"schmid":
+  - firstname: ["Cordelia"]
+    url: https://thoth.inrialpes.fr/~schmid/
+
+"sharma":
+  - firstname: ["Vivek"]
+    url: https://vivoutlaw.github.io/
+
+  - firstname: ["Charu"]
+    url: https://sites.google.com/site/charusharmacseiith/
+
+"shriram":
+  - firstname: ["Jaidev"]
+    url: https://jaidevshriram.com/
+
+"singh":
+  - firstname: ["Aditya Kumar"]
+    url: https://rodosingh.github.io/
+
+  - firstname: ["Darshan"]
+    url: https://darshansingh11.github.io/
+
+"sivic":
+  - firstname: ["Josef"]
+    url: http://people.ciirc.cvut.cz/~sivic/
+
+"snoek":
+  - firstname: ["Cees G M"]
+    url: https://www.ceessnoek.info/
+
+"sreekumar":
+  - firstname: ["Vishnu"]
+    url: https://www.mandalab.org/
+
+"srivastava":
+  - firstname: ["Dhruv"]
+    url: https://www.linkedin.com/in/dhruvhacks/
+
+"stiefelhagen":
+  - firstname: ["Rainer"]
+    url: https://cvhci.anthropomatik.kit.edu/people_596.php
+
+"taunk":
+  - firstname: ["Dhaval"]
+    url: https://dhavaltaunk08.github.io/
+
+"torralba":
+  - firstname: ["Antonio"]
+    url: https://groups.csail.mit.edu/vision/torralbalab/
+
+"toshniwal":
+  - firstname: ["Shubham"]
+    url: https://shtoshni.github.io/
+
+"urtasun":
+  - firstname: ["Raquel"]
+    url: http://www.cs.toronto.edu/~urtasun/
+
+"varma":
+  - firstname: ["Vasudeva"]
+    url: https://irel.iiit.ac.in/vasu/index.html
+
+"verma":
+  - firstname: ["Arsh"]
+    url: https://www.linkedin.com/in/arshverma/
+
+"vicol":
+  - firstname: ["Paul"]
+    url: https://www.paulvicol.com/
+
+"vigneswaran":
+  - firstname: ["Rahul"]
+    url: https://rahulvigneswaran.github.io/
+
+"zhou":
+  - firstname: ["Yuhao"]
+    url: https://henryzhou7.github.io/
+
+"zhukov":
+  - firstname: ["Dimitri"]
+    url: https://www.di.ens.fr/dimitri.zhukov/
+
+"zisserman":
+  - firstname: ["Andrew"]
+    url: https://www.robots.ox.ac.uk/~az/
+
+

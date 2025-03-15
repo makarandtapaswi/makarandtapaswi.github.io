@@ -1,0 +1,107 @@
+---
+layout: page
+title: Students
+permalink: /students/
+description: they do all the hard work!
+nav: true
+nav_order: 3
+---
+
+<span style="color: darkred; font-weight: bold;">Note to Prospective Students</span>  
+Thanks for your interest in working with our group. Unfortunately our lab is quite full and I will not be taking any further students till monsoon 2026.
+<!--I am not looking for any further students till July 2025 (IIIT Monsoon semester).-->
+<!--Thanks for your interest, I am looking for 1 highly motivated MS Research student starting in July 2023 (IIIT Monsoon semester).
+Reach out to me with your CV and a short statement on the research you would like to carry out.-->
+<!--If you are still applying, please fill [this form](https://forms.office.com/r/5ZXsQKv5K0) before sending an email. It will increase your chances of me replying and will show that you are serious (and have read my website!).-->
+
+I will also **not be taking any students for short-term or summer internships**.
+Due to the overwhelming number of non-personalized email requests, apologies for not being able to reply to each one.
+
+
+**IIIT Hyderabad**
+
+PhD students
+- 2024- [Dhruv Srivastava](https://www.linkedin.com/in/dhruvhacks/), part-time with Adobe Research
+
+
+Degree students: MS Research / Dual Degree / UG Honors
+- 2022- [Eshika Khandelwal](https://esh04.github.io/), Dual degree
+- 2023- [Varun Gupta](https://varungupta31.github.io), MS Research
+- 2023- [Pratyaksh Gautam](https://hi-im-buggy.github.io/), Dual degree, with Vinoo Alluri
+- 2023- [Hardik Mittal](https://www.linkedin.com/in/mhardik003), Dual degree, IndiaAI Fellow
+- 2023- [Lakshmipathi Balaji](https://www.linkedin.com/in/lakshmipathi-balaji-a46183218/), Dual degree, IndiaAI Fellow
+- 2023- [Vedansh Agrawal](https://www.linkedin.com/in/vedansh-agrawal-ab5377289/), Dual degree, with Vinoo Alluri
+- 2023- [Haran Raajesh](https://haran71.github.io/), UG Honors
+- 2024- [Shivank Saxena](), MS Research
+<!-- - 2025- [Vishesh Saraswat](https://www.linkedin.com/in/vishesh-saraswat/), Dual degree -->
+
+
+External/Project students and Research Assistants (RA)
+- 2023- [Manu Gaur](https://manugaurdl.github.io/), RA
+- 2023- [Vishal Mandadi](https://vishal-2000.github.io/), RA with Vladimir Petrik (CTU Prague)
+- 2024- [Divy Kala](https://www.linkedin.com/in/divy-kala), RA
+
+
+Graduated Alumni
+- 2022-24: [Kawshik Manikantan](http://kawshikmanikantan.github.io/), Dual degree, with Vineet Gandhi, next: AMD Research internship
+- 2021-24: [Darshan Singh](https://darshansingh11.github.io), RA -> MS Research, next: Google DeepMind India (prev: FastCode.ai)
+- 2021-24: [Dhruv Srivastava](https://www.linkedin.com/in/dhruvhacks/), MS Research, next: Adobe Research and part-time PhD
+- 2021-24: [Aditya Kumar Singh](https://rodosingh.github.io/), MS Research, next: AMD Research (prev: Microsoft Research internship)
+- 2021-23: [Zeeshan Khan](https://zeeshank95.github.io/), MS Research, with CV Jawahar, next: PhD at Inria Paris
+
+
+Other Past Members
+- 2024: [Shashwat Singh](https://shashwat1002.github.io/), independent study
+- 2022-24: [Piyush Bagad](https://bpiyush.github.io/), MS -> PhD student with Cees Snoek (UvA), Andrew Zisserman (U. Oxford)
+- 2021-23: [D Naveen Reddy](https://dnaveenr.github.io/), part-time RA, continue: Sensara Technologies
+- 2021-23: [Nomaan Qureshi](https://qureshinomaan.github.io/), RA with Vladimir Petrik (CTU Prague), next: MS Robotics at CMU
+- 2022-23: [Amit Pandey](https://amitpandey-research.github.io/), RA, next: Schneider Electric
+- 2022: [Abhijeet Bhattacharya](https://sites.google.com/view/abhijeet-bhattacharya)
+- 2021-22: Anchit Gupta, with CV Jawahar (MS Research)
+- 2020-22: [Rahul Vigneswaran](https://rahulvigneswaran.github.io/), with V. Balasubramanian (IIT H) and Marc Law (Nvidia), next: MS at IIT H
+- 2021-22: [Kartheek Akella](https://asvskartheek.github.io/), with CV Jawahar
+- 2021-22: [Jaidev Shriram](https://jaidevshriram.com/), independent study with Vinoo Alluri, next: MS at UCSD
+
+
+
+**Wadhwani AI** (not students!):
+
+I have the pleasure of working with and mentoring wonderful junior ML researchers at Wadhwani AI.
+
+- 2024- [Yashwardhan Chaudhuri](https://www.linkedin.com/in/yashwardhan-chaudhuri-82056b201)
+- 2023- [Ayush Deva](https://www.linkedin.com/in/ayushdeva/)
+- 2022- [Mayur Arvind](https://www.linkedin.com/in/mayur-arvind-00555b166/)
+- 2022- [Yugam Tiwari](https://www.linkedin.com/in/tiwari-yugam/)
+- 2022- [Harsh Shukla](https://www.linkedin.com/in/harshukla/)
+- 2021- [Yash Khandelwal](https://www.linkedin.com/in/yash12khandelwal)
+- 2021- [Anmol Ojha](https://www.linkedin.com/in/anmolojha15/)
+- 2023-24: [Jatin Agrawal](https://www.linkedin.com/in/jatin-agrawal-20a9a8125/), joined Observe.ai
+- 2022-24: [Ashish Gupta](https://www.linkedin.com/in/ashish-gupta-36934874/), joined Atlys
+- 2022: [Sagnik Mukherjee](https://www.linkedin.com/in/sagnik-mukherjee-465825160/), joined Microsoft
+- 2021-24: [Arsh Verma](https://www.linkedin.com/in/arshverma), joined a Masters program at CMU
+- 2021-22: [Anish Madan](https://anishmadan23.github.io/), joined a Masters program at CMU
+- 2020-22: [Abhishek Maiti](http://abhishekmaiti.com/), joined LinkedIn
+- 2020-21: [Piyush Bagad](https://bpiyush.github.io/), joined a Masters program at UvA
+- 2020-21: [Aditya Sarma](https://adityaas.github.io/), joined a Masters program at Gatech
+- 2020-21: [Mayank Lunayach](https://mayank.lunayach.me/), joined a Masters program at Gatech
+
+
+**Inria Paris, France**:
+
+- [Pierre-Louis Guhur](https://www.linkedin.com/in/pierre-louis-guhur-51130495/), PhD student with Ivan Laptev and Cordelia Schmid
+- [Anna Kukleva](https://annusha.github.io/), visiting Masters with Ivan Laptev, joined MPII-Saarbrücken as a PhD student
+
+
+**University of Toronto, Canada**:
+- [Paul Vicol](https://www.paulvicol.com/), PhD student with the UofT ML group
+- [Seung Wook Kim](https://seung-kim.github.io/seungkim/), Masters student with Sanja Fidler, continued as a PhD student at UofT
+- [Atef Chaudhury](https://www.linkedin.com/in/atefchaudhury/), Masters student with Sanja Fidler, joined Google
+- [Jiaman Li](https://lijiaman.github.io/), Masters student with Sanja Fidler, joined USC as a PhD student
+- [Yuhao (Henry) Zhou](https://henryzhou7.github.io/), Bachelor student with Sanja Fidler, joined FAIR as an AI resident
+
+
+**Karlsruhe Institute of Technology, Germany**:
+- [Vivek Sharma](https://vivoutlaw.github.io/), PhD student with Rainer Stiefelhagen, joined MIT for a Postdoc
+- [Monica-Laura Haurilet](https://cvhci.anthropomatik.kit.edu/~mhaurile/), Masters student with Rainer Stiefelhagen, joined KIT as a PhD student
+- [Esam Ghaleb](https://www.linkedin.com/in/esamghaleb/), visiting Masters student with Hazim Kemal Ekenel, joined Maastricht Uni as a PhD student
+
