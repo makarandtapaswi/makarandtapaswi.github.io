@@ -9,6 +9,7 @@ nav_order: 3
 
 <span style="color: darkred; font-weight: bold;">Note to Prospective Students</span>  
 Thanks for your interest in working with our group. Unfortunately our lab is quite full and I will not be taking any further students till monsoon 2026.
+
 <!--I am not looking for any further students till July 2025 (IIIT Monsoon semester).-->
 <!--Thanks for your interest, I am looking for 1 highly motivated MS Research student starting in July 2023 (IIIT Monsoon semester).
 Reach out to me with your CV and a short statement on the research you would like to carry out.-->
