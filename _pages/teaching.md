@@ -21,4 +21,3 @@ nav_order: 6
 - 2022 Spring: Topics in Deep Learning - Graph Representation Learning (co-teaching with [Charu Sharma](https://sites.google.com/site/charusharmacseiith/)).
 - 2021 Monsoon: Guest lecture on ConvNets for the course Statistical Methods in AI, [slides](https://iiitaphyd-my.sharepoint.com/:p:/g/personal/makarand_tapaswi_iiit_ac_in/ESuB4WDZc3BNrgGDzDc5icMBsZemaGyzr6bV7lyak30M-g)
 - 2021 [CVIT Summer School](http://cvit.iiit.ac.in/summerschool2021/): Recent Advances in Video and Language
-

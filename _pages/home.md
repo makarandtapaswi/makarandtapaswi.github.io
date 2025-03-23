@@ -5,7 +5,7 @@ permalink: /
 subtitle: <a href='#'>Wadhwani AI</a>, <a href='#'>IIIT Hyderabad</a>
 
 profile:
-  align: right 
+  align: right
   image: personal/makarand_udaipur.jpg
   image_circular: false # crops the image to make it circular
   more_info:
@@ -29,4 +29,3 @@ Hi! I am a Principal Machine Learning Scientist at [Wadhwani AI](https://www.wad
 At Wadhwani AI, we are developing AI solutions that create social impact. In particular, I work on several projects in education and MNCH (maternal, newborn, and child health).
 
 At IIIT, I continue to work on projects at the intersection of video and language understanding, especially related to analyzing stories.
-

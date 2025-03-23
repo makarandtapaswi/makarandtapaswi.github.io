@@ -17,14 +17,14 @@ Reach out to me with your CV and a short statement on the research you would lik
 I will also **not be taking any students for short-term or summer internships**.
 Due to the overwhelming number of non-personalized email requests, apologies for not being able to reply to each one.
 
-
 **IIIT Hyderabad**
 
 PhD students
+
 - 2024- [Dhruv Srivastava](https://www.linkedin.com/in/dhruvhacks/), part-time with Adobe Research
 
-
 Degree students: MS Research / Dual Degree / UG Honors
+
 - 2022- [Eshika Khandelwal](https://esh04.github.io/), Dual degree
 - 2023- [Varun Gupta](https://varungupta31.github.io), MS Research
 - 2023- [Pratyaksh Gautam](https://hi-im-buggy.github.io/), Dual degree, with Vinoo Alluri
@@ -35,22 +35,22 @@ Degree students: MS Research / Dual Degree / UG Honors
 - 2024- [Shivank Saxena](), MS Research
 <!-- - 2025- [Vishesh Saraswat](https://www.linkedin.com/in/vishesh-saraswat/), Dual degree -->
 
-
 External/Project students and Research Assistants (RA)
+
 - 2023- [Manu Gaur](https://manugaurdl.github.io/), RA
 - 2023- [Vishal Mandadi](https://vishal-2000.github.io/), RA with Vladimir Petrik (CTU Prague)
 - 2024- [Divy Kala](https://www.linkedin.com/in/divy-kala), RA
 
-
 Graduated Alumni
+
 - 2022-24: [Kawshik Manikantan](http://kawshikmanikantan.github.io/), Dual degree, with Vineet Gandhi, next: AMD Research internship
 - 2021-24: [Darshan Singh](https://darshansingh11.github.io), RA -> MS Research, next: Google DeepMind India (prev: FastCode.ai)
 - 2021-24: [Dhruv Srivastava](https://www.linkedin.com/in/dhruvhacks/), MS Research, next: Adobe Research and part-time PhD
 - 2021-24: [Aditya Kumar Singh](https://rodosingh.github.io/), MS Research, next: AMD Research (prev: Microsoft Research internship)
 - 2021-23: [Zeeshan Khan](https://zeeshank95.github.io/), MS Research, with CV Jawahar, next: PhD at Inria Paris
 
-
 Other Past Members
+
 - 2024: [Shashwat Singh](https://shashwat1002.github.io/), independent study
 - 2022-24: [Piyush Bagad](https://bpiyush.github.io/), MS -> PhD student with Cees Snoek (UvA), Andrew Zisserman (U. Oxford)
 - 2021-23: [D Naveen Reddy](https://dnaveenr.github.io/), part-time RA, continue: Sensara Technologies
@@ -61,8 +61,6 @@ Other Past Members
 - 2020-22: [Rahul Vigneswaran](https://rahulvigneswaran.github.io/), with V. Balasubramanian (IIT H) and Marc Law (Nvidia), next: MS at IIT H
 - 2021-22: [Kartheek Akella](https://asvskartheek.github.io/), with CV Jawahar
 - 2021-22: [Jaidev Shriram](https://jaidevshriram.com/), independent study with Vinoo Alluri, next: MS at UCSD
-
-
 
 **Wadhwani AI** (not students!):
 
@@ -85,23 +83,21 @@ I have the pleasure of working with and mentoring wonderful junior ML researcher
 - 2020-21: [Aditya Sarma](https://adityaas.github.io/), joined a Masters program at Gatech
 - 2020-21: [Mayank Lunayach](https://mayank.lunayach.me/), joined a Masters program at Gatech
 
-
 **Inria Paris, France**:
 
 - [Pierre-Louis Guhur](https://www.linkedin.com/in/pierre-louis-guhur-51130495/), PhD student with Ivan Laptev and Cordelia Schmid
 - [Anna Kukleva](https://annusha.github.io/), visiting Masters with Ivan Laptev, joined MPII-Saarbrücken as a PhD student
 
-
 **University of Toronto, Canada**:
+
 - [Paul Vicol](https://www.paulvicol.com/), PhD student with the UofT ML group
 - [Seung Wook Kim](https://seung-kim.github.io/seungkim/), Masters student with Sanja Fidler, continued as a PhD student at UofT
 - [Atef Chaudhury](https://www.linkedin.com/in/atefchaudhury/), Masters student with Sanja Fidler, joined Google
 - [Jiaman Li](https://lijiaman.github.io/), Masters student with Sanja Fidler, joined USC as a PhD student
 - [Yuhao (Henry) Zhou](https://henryzhou7.github.io/), Bachelor student with Sanja Fidler, joined FAIR as an AI resident
 
-
 **Karlsruhe Institute of Technology, Germany**:
+
 - [Vivek Sharma](https://vivoutlaw.github.io/), PhD student with Rainer Stiefelhagen, joined MIT for a Postdoc
 - [Monica-Laura Haurilet](https://cvhci.anthropomatik.kit.edu/~mhaurile/), Masters student with Rainer Stiefelhagen, joined KIT as a PhD student
 - [Esam Ghaleb](https://www.linkedin.com/in/esamghaleb/), visiting Masters student with Hazim Kemal Ekenel, joined Maastricht Uni as a PhD student
-

@@ -28,7 +28,8 @@ title = {{IdentifyMe: A Challenging Mention Resolution Benchmark for LLMs}},
 abstract = {Recent evaluations of LLMs on coreference resolution have revealed that traditional output formats and evaluation metrics do not fully capture the models' referential understanding. To address this, we introduce IdentifyMe, a new benchmark for mention resolution presented in a multiple-choice question (MCQ) format, commonly used for evaluating LLMs. IdentifyMe features long narratives and employs heuristics to exclude easily identifiable mentions, creating a more challenging task. The benchmark also consists of a curated mixture of different mention types and corresponding entities, allowing for a fine-grained analysis of model performance. We evaluate both closed- and open source LLMs on IdentifyMe and observe a significant performance gap (20-30%) between the state-of-the-art sub-10B open models vs. closed ones. We observe that pronominal mentions, which have limited surface information, are typically much harder for models to resolve than nominal mentions. Additionally, we find that LLMs often confuse entities when their mentions overlap in nested structures. The highest-scoring model, GPT-4o, achieves 81.9% accuracy, highlighting the strong referential capabilities of state-of-the-art LLMs while also indicating room for further improvement.},
 year = {2025},
 booktitle = {Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics (NAACL)},
-month = {May}
+month = {May},
+doi = {10.18653/v1/2024.emnlp-main.652}
 }
 
 @inproceedings{Bagad2025_PouringSounds,
@@ -38,6 +39,7 @@ filtertype = {conference},
 preview = {icassp2025-pouringsounds.jpg},
 pdf = {http://www.cs.toronto.edu/%7Emakarand/papers/ICASSP2025-PouringWater.pdf},
 html = {https://bpiyush.github.io/pouring-water-website/},
+video = {https://www.youtube.com/watch?v=Yq1Ic0GXeiM},
 code = {https://github.com/bpiyush/SoundOfWater},
 arxiv = {2411.11222},
 author = {Piyush Bagad and Makarand Tapaswi and Cees G M Snoek and Andrew Zisserman},
@@ -158,7 +160,8 @@ title = {{"Previously on ..." From Recaps to Story Summarization}},
 abstract = {We introduce multimodal story summarization by leveraging TV episode recaps - short video sequences interweaving key story moments from previous episodes to bring viewers up to speed. We propose PlotSnap, a dataset featuring two crime thriller TV shows with rich recaps and long episodes of 40 minutes. Story summarization labels are unlocked by matching recap shots to corresponding sub-stories in the episode. We propose a hierarchical model TaleSumm that processes entire episodes by creating compact shot and dialog representations, and predicts importance scores for each video shot and dialog utterance by enabling interactions between local story groups. Unlike traditional summarization, our method extracts multiple plot points from long videos. We present a thorough evaluation on story summarization, including promising cross-series generalization. TaleSumm also shows good results on classic video summarization benchmarks.},
 year = {2024},
 booktitle = {Conference on Computer Vision and Pattern Recognition (CVPR)},
-month = {Jun}
+month = {Jun},
+doi = {10.1109/CVPR52733.2024.01294}
 }
 
 @inproceedings{Haran2024_MICap,
@@ -177,7 +180,8 @@ title = {{MICap: A Unified Model for Identity-aware Movie Descriptions}},
 abstract = {Characters are an important aspect of any storyline and identifying and including them in descriptions is necessary for story understanding. While previous work has largely ignored identity and generated captions with someone (anonymized names), recent work formulates id-aware captioning as a fill-in-the-blanks (FITB) task, where, given a caption with blanks, the goal is to predict person id labels. However, to predict captions with ids, a two-stage approach is required: first predict captions with someone, then fill in identities. In this work, we present a new single stage approach that can seamlessly switch between id-aware caption generation or FITB when given a caption with blanks. Our model, Movie-Identity Captioner (MICap), uses a shared auto-regressive decoder that benefits from training with FITB and full-caption generation objectives, while the encoder can benefit from or disregard captions with blanks as input. Another challenge with id-aware captioning is the lack of a metric to capture subtle differences between person ids. To this end, we introduce iSPICE, a caption evaluation metric that focuses on identity tuples created through intermediate scene graphs. We evaluate MICap on Large-Scale Movie Description Challenge (LSMDC), where we show a 4.2% improvement in FITB accuracy, and a 1-2% bump in classic captioning metrics.},
 year = {2024},
 booktitle = {Conference on Computer Vision and Pattern Recognition (CVPR)},
-month = {Jun}
+month = {Jun},
+doi = {10.1109/CVPR52733.2024.01329}
 }
 
 @inproceedings{WIAI2024_CVPMNurtureNet,
@@ -192,11 +196,12 @@ title = {{NurtureNet: A Multi-task Video-based Approach for Newborn Anthropometr
 abstract = {Malnutrition among newborns is a top public health concern in developing countries. Identification and subsequent growth monitoring are key to successful interventions. However, this is challenging in rural communities where health systems tend to be inaccessible and under-equipped, with poor adherence to protocol. Our goal is to equip health workers and public health systems with a solution for contactless newborn anthropometry in the community. We propose NurtureNet, a multi-task model that fuses visual information (a video taken with a low-cost smartphone) with tabular inputs to regress multiple anthropometry estimates including weight, length, head circumference, and chest circumference. We show that visual proxy tasks of segmentation and keypoint prediction further improve performance. We establish the efficacy of the model through several experiments and achieve a relative error of 3.9% and mean absolute error of 114.3 g for weight estimation. Model compression to 15 MB also allows offline deployment to low-cost smartphones.},
 year = {2024},
 booktitle = {CVPR Worskhop on Computer Vision for Physiological Measurements (CVPM)},
-month = {Jun}
+month = {Jun},
+doi = {10.1109/CVPRW63382.2024.00038}
 }
 
 @inproceedings{Darshan2024_FiGCLIP,
-special = {Preprint},
+special = {arXiv Preprint},
 bibtex_show = {true},
 filtertype = {preprint},
 preview = {arxiv2401-figclip.jpg},
@@ -223,7 +228,8 @@ title = {{How you feelin'? Learning Emotions and Mental States in Movie Scenes}}
 abstract = {Movie story analysis requires understanding characters' emotions and mental states. Towards this goal, we formulate emotion understanding as predicting a diverse and multi-label set of emotions at the level of a movie scene and for each character. We propose EmoTx, a multimodal Transformer-based architecture that ingests videos, multiple characters, and dialog utterances to make joint predictions. By leveraging annotations from the MovieGraphs dataset, we aim to predict classic emotions (e.g. happy, angry) and other mental states (e.g. honest, helpful). We conduct experiments on the most frequently occurring 10 and 25 labels, and a mapping that clusters 181 labels to 26. Ablation studies and comparison against adapted state-of-the-art emotion recognition approaches shows the effectiveness of EmoTx. Analyzing EmoTx's self-attention scores reveals that expressive emotions often look at character tokens while other mental states rely on video and dialog cues.},
 year = {2023},
 booktitle = {Conference on Computer Vision and Pattern Recognition (CVPR)},
-month = {Jun}
+month = {Jun},
+doi = {10.1109/CVPR52729.2023.00248}
 }
 
 @inproceedings{Bagad2023_TestOfTime,
@@ -241,7 +247,8 @@ title = {{Test of Time: Instilling Video-Language Models with a Sense of Time}},
 abstract = {Modeling and understanding time remains a challenge in contemporary video understanding models. With language emerging as a key driver towards powerful generalization, it is imperative for foundational video-language models to have a sense of time. In this paper, we consider a specific aspect of temporal understanding: consistency of time order as elicited by before/after relations. We establish that six existing video-language models struggle to understand even such simple temporal relations. We then question whether it is feasible to equip these foundational models with temporal awareness without re-training them from scratch. Towards this, we propose a temporal adaptation recipe on top of one such model, VideoCLIP, based on post-pretraining on a small amount of video-text data. We conduct a zero-shot evaluation of the adapted models on six datasets for three downstream tasks which require a varying degree of time awareness. We observe encouraging performance gains especially when the task needs higher time awareness. Our work serves as a first step towards probing and instilling a sense of time in existing video-language models without the need for data and compute-intense training from scratch.},
 year = {2023},
 booktitle = {Conference on Computer Vision and Pattern Recognition (CVPR)},
-month = {Jun}
+month = {Jun},
+doi = {10.1109/CVPR52729.2023.00247}
 }
 
 @inproceedings{Taunk2023_GrapeQA,
@@ -255,7 +262,8 @@ title = {{GrapeQA: GRaph Augmentation and Pruning to Enhance Question-Answering}
 abstract = {Commonsense question-answering (QA) methods combine the power of pre-trained Language Models (LM) with the reasoning provided by Knowledge Graphs (KG). A typical approach collects nodes relevant to the QA pair from a KG to form a Working Graph (WG) followed by reasoning using Graph Neural Networks(GNNs). This faces two major challenges: (i) it is difficult to capture all the information from the QA in the WG, and (ii) the WG contains some irrelevant nodes from the KG. To address these, we propose GrapeQA with two simple improvements on the WG: (i) Prominent Entities for Graph Augmentation identifies relevant text chunks from the QA pair and augments the WG with corresponding latent representations from the LM, and (ii) Context-Aware Node Pruning removes nodes that are less relevant to the QA pair. We evaluate our results on OpenBookQA, CommonsenseQA and MedQA-USMLE and see that GrapeQA shows consistent improvements over its LM + KG predecessor (QA-GNN in particular) and large improvements on OpenBookQA.},
 year = {2023},
 booktitle = {WWW Workshop on Natural Language Processing for Knowledge Graph Construction (NLP4KGc)},
-month = {May}
+month = {May},
+doi = {10.1145/3543873.3587651}
 }
 
 @inproceedings{Singh2023_AVLectures,
@@ -273,7 +281,8 @@ title = {{Unsupervised Audio-Visual Lecture Segmentation}},
 abstract = {Over the last decade, online lecture videos have become increasingly popular and have experienced a meteoric rise during the pandemic. However, video-language research has primarily focused on instructional videos or movies, and tools to help students navigate the growing online lectures are lacking. Our first contribution is to facilitate research in the educational domain by introducing AVLectures, a large-scale dataset consisting of 86 courses with over 2,350 lectures covering various STEM subjects. Each course contains video lectures, transcripts, OCR outputs for lecture frames, and optionally lecture notes, slides, assignments, and related educational content that can inspire a variety of tasks. Our second contribution is introducing video lecture segmentation that splits lectures into bite-sized topics. Lecture clip representations leverage visual, textual, and OCR cues and are trained on a pretext self-supervised task of matching the narration with the temporally aligned visual content. We formulate lecture segmentation as an unsupervised task and use these representations to generate segments using a temporally consistent 1-nearest neighbor algorithm, TW-FINCH. We evaluate our method on 15 courses and compare it against various visual and textual baselines, outperforming all of them. Our comprehensive ablation studies also identify the key factors driving the success of our approach.},
 year = {2023},
 booktitle = {Winter Conference on Applications of Computer Vision (WACV)},
-month = {Jan}
+month = {Jan},
+doi = {10.1109/WACV56688.2023.00520}
 }
 
 @inproceedings{Shriram2022_BookMusic,
@@ -408,7 +417,8 @@ title = {{Think Global, Act Local: Dual-scale Graph Transformer for Vision-and-L
 abstract = {Following language instructions to navigate in unseen environments is a challenging problem for autonomous embodied agents. The agent not only needs to ground languages in visual scenes, but also should explore the environment to reach its target. In this work, we propose a dual-scale graph transformer (DUET) for joint long-term action planning and fine-grained cross-modal understanding. We build a topological map on-the-fly to enable efficient exploration in global action space. To balance the complexity of large action space reasoning and fine-grained language grounding, we dynamically combine a fine-scale encoding over local observations and a coarse-scale encoding on a global map via graph transformers. The proposed approach, DUET, significantly outperforms state-of-the-art methods on goal-oriented vision-and-language navigation (VLN) benchmarks REVERIE and SOON. It also improves the success rate on the fine-grained VLN benchmark R2R.},
 year = {2022},
 booktitle = {Conference on Computer Vision and Pattern Recognition (CVPR)},
-month = {Jun}
+month = {Jun},
+doi = {10.1109/CVPR52688.2022.01604}
 }
 
 @article{Tapaswi2021_ActionDetection,
@@ -474,7 +484,7 @@ title = {{Learning Object Manipulation Skills via Approximate State Estimation f
 abstract = {Humans are adept at learning new tasks by watching a few instructional videos. On the other hand, robots that learn new actions either require a lot of effort through trial and error, or use expert demonstrations that are challenging to obtain. In this paper, we explore a method that facilitates learning object manipulation skills directly from videos. Leveraging recent advances in 2D visual recognition and differentiable rendering, we develop an optimization based method to estimate a coarse 3D state representation for the hand and the manipulated object(s) without requiring any supervision. We use these trajectories as dense rewards for an agent that learns to mimic them through reinforcement learning. We evaluate our method on simple single- and two-object actions from the Something-Something dataset. Our approach allows an agent to learn actions from single videos, while watching multiple demonstrations makes the policy more robust. We show that policies learned in a simulated environment can be easily transferred to a real robot.},
 year = {2020},
 booktitle = {Conference on Robot Learning (CoRL)},
-month = {Nov},
+month = {Nov}
 }
 
 @inproceedings{Kukleva2020_MGIntRel,
