@@ -4,14 +4,29 @@ special = {New!},
 bibtex_show = {true},
 filtertype = {conference},
 preview = {cvpr2025-velociti.jpg},
+pdf = {http://www.cs.toronto.edu/%7Emakarand/papers/CVPR2025_VELOCITI.pdf},
 html = {https://katha-ai.github.io/projects/velociti/},
 code = {https://github.com/katha-ai/VELOCITI},
 arxiv = {2406.10889},
 author = {Darshana Saravanan* and Varun Gupta* and Darshan Singh* and Zeeshan Khan and Vineet Gandhi and Makarand Tapaswi},
 title = {{VELOCITI: Benchmarking Video-Language Compositional Reasoning with Strict Entailment}},
-abstract = {[coming soon]},
+abstract = {A fundamental aspect of compositional reasoning in a video is associating people and their actions across time. Recent years have seen great progress in general-purpose vision or video models and a move towards long-video understanding. While exciting, we take a step back and ask: are current models good at compositional reasoning on short videos? To this end, we introduce VELOCITI, a benchmark to study Video-LLMs by disentangling and assessing the comprehension of agents, actions, and their associations across multiple events. We adopt the Video-Language Entailment setup and propose StrictVLE that requires correct classification (rather than ranking) of the positive and negative caption. We evaluate several models and observe that even the best, LLaVA-OneVision (44.5%) and Gemini-1.5-Pro (49.3%), are far from human accuracy at 93.0%. Results show that action understanding lags behind agents, and negative captions created using entities appearing in the video perform worse than those obtained from pure text manipulation. We also present challenges with ClassicVLE and multiple-choice (MC) evaluation, strengthening our preference for StrictVLE. Finally, we validate that our benchmark requires visual inputs of multiple frames making it ideal to study video-language compositional reasoning.},
 year = {2025},
 booktitle = {Conference on Computer Vision and Pattern Recognition (CVPR)},
+month = {Jun}
+}
+
+@inproceedings{Saravanan2025_BindingID,
+special = {New!},
+bibtex_show = {true},
+filtertype = {workshop},
+preview = {cvprw2025-miv-bindingid.jpg},
+pdf = {http://www.cs.toronto.edu/%7Emakarand/papers/CVPRW2025-MIV_BindingID.pdf},
+author = {Darshana Saravanan and Makarand Tapaswi and Vineet Gandhi},
+title = {{Investigating Mechanisms for In-Context Vision Language Binding}},
+abstract = {To understand a prompt, Vision-Language models (VLMs) must perceive the image, comprehend the text, and build associations within and across both modalities. For instance, given an 'image of a red toy car', the model should associate this image to phrases like 'car', 'red toy', 'red object', etc. Feng and Steinhardt propose the Binding ID mechanism in LLMs, suggesting that the entity and its corresponding attribute tokens share a Binding ID vector in the model activations. We investigate this for image-text binding in VLMs using a synthetic dataset and task that requires models to associate 3D objects in an image with their descriptions in the text. Our experiments demonstrate that VLMs assign a distinct Binding ID to an object's image tokens and its textual references, enabling in-context association.},
+year = {2025},
+booktitle = {CVPR Worskhop on Mechanistic Interpretability in Vision (MIV)},
 month = {Jun}
 }
 
@@ -28,8 +43,7 @@ title = {{IdentifyMe: A Challenging Mention Resolution Benchmark for LLMs}},
 abstract = {Recent evaluations of LLMs on coreference resolution have revealed that traditional output formats and evaluation metrics do not fully capture the models' referential understanding. To address this, we introduce IdentifyMe, a new benchmark for mention resolution presented in a multiple-choice question (MCQ) format, commonly used for evaluating LLMs. IdentifyMe features long narratives and employs heuristics to exclude easily identifiable mentions, creating a more challenging task. The benchmark also consists of a curated mixture of different mention types and corresponding entities, allowing for a fine-grained analysis of model performance. We evaluate both closed- and open source LLMs on IdentifyMe and observe a significant performance gap (20-30%) between the state-of-the-art sub-10B open models vs. closed ones. We observe that pronominal mentions, which have limited surface information, are typically much harder for models to resolve than nominal mentions. Additionally, we find that LLMs often confuse entities when their mentions overlap in nested structures. The highest-scoring model, GPT-4o, achieves 81.9% accuracy, highlighting the strong referential capabilities of state-of-the-art LLMs while also indicating room for further improvement.},
 year = {2025},
 booktitle = {Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics (NAACL)},
-month = {May},
-doi = {10.18653/v1/2024.emnlp-main.652}
+month = {May}
 }
 
 @inproceedings{Bagad2025_PouringSounds,
@@ -38,6 +52,7 @@ bibtex_show = {true},
 filtertype = {conference},
 preview = {icassp2025-pouringsounds.jpg},
 pdf = {http://www.cs.toronto.edu/%7Emakarand/papers/ICASSP2025-PouringWater.pdf},
+twitter = {https://x.com/bagad_piyush/status/1910015684823622120},
 html = {https://bpiyush.github.io/pouring-water-website/},
 video = {https://www.youtube.com/watch?v=Yq1Ic0GXeiM},
 code = {https://github.com/bpiyush/SoundOfWater},
@@ -112,7 +127,8 @@ title = {{Major Entity Identification: A Generalizable Alternative to Coreferenc
 abstract = {The limited generalization of coreference resolution (CR) models has been a major bottleneck in the task's broad application. Prior work has identified annotation differences, especially for mention detection, as one of the main reasons for the generalization gap and proposed using additional annotated target domain data. Rather than relying on this additional annotation, we propose an alternative formulation of the CR task, Major Entity Identification (MEI), where we: (a) assume the target entities to be specified in the input, and (b) limit the task to only the frequent entities. Through extensive experiments, we demonstrate that MEI models generalize well across domains on multiple datasets with supervised models and LLM-based few-shot prompting. Additionally, the MEI task fits the classification framework, which enables the use of classification-based metrics that are more robust than the current CR metrics. Finally, MEI is also of practical use as it allows a user to search for all mentions of a particular entity or a group of entities of interest.},
 year = {2024},
 booktitle = {Empirical Methods in Natural Language Processing (EMNLP)},
-month = {Nov}
+month = {Nov},
+doi = {10.18653/v1/2024.emnlp-main.652}
 }
 
 @inproceedings{Manu2024_D3Benchmark,
