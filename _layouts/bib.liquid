@@ -190,6 +190,9 @@
     {% if entry.special %}
       <div class="bib-special">{{ entry.special }}</div>
     {% endif %}
+    {% if entry.info %}
+      <div class="bib-info">Note: {{ entry.info }}</div>
+    {% endif %}
     {% if entry.media %}
       <div class="bib-media">
         Media:

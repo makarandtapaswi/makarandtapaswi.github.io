@@ -24,28 +24,32 @@ PhD students
 
 - 2024- [Dhruv Srivastava](https://www.linkedin.com/in/dhruvhacks/), part-time with Adobe Research
 
-Degree students: MS Research / Dual Degree / UG Honors
+Degree students: MS Research / Dual Degree / UG
 
 - 2022- [Eshika Khandelwal](https://esh04.github.io/), Dual degree
 - 2023- [Varun Gupta](https://varungupta31.github.io), MS Research
-- 2023- [Pratyaksh Gautam](https://hi-im-buggy.github.io/), Dual degree, with Vinoo Alluri
 - 2023- [Hardik Mittal](https://www.linkedin.com/in/mhardik003), Dual degree, IndiaAI Fellow
 - 2023- [Lakshmipathi Balaji](https://www.linkedin.com/in/lakshmipathi-balaji-a46183218/), Dual degree, IndiaAI Fellow
+- 2023- [Pratyaksh Gautam](https://hi-im-buggy.github.io/), Dual degree, with Vinoo Alluri
 - 2023- [Vedansh Agrawal](https://www.linkedin.com/in/vedansh-agrawal-ab5377289/), Dual degree, with Vinoo Alluri
-- 2023- [Haran Raajesh](https://haran71.github.io/), UG Honors
-- 2024- [Shivank Saxena](), MS Research
-<!-- - 2025- [Vishesh Saraswat](https://www.linkedin.com/in/vishesh-saraswat/), Dual degree -->
+- 2024- Shivank Saxena, MS Research
+- 2024- [Adhiraj Deshmukh](https://www.linkedin.com/in/adhi01/), Dual degree, with Vineet Gandhi
+- 2025- [Vishesh Saraswat](https://www.linkedin.com/in/vishesh-saraswat/), Dual degree
+- 2025- Ananth Rajesh, UG Honors
+- 2025- Itikela Bhaskar, UG
 
 External/Project students and Research Assistants (RA)
 
 - 2023- [Manu Gaur](https://manugaurdl.github.io/), RA
 - 2023- [Vishal Mandadi](https://vishal-2000.github.io/), RA with Vladimir Petrik (CTU Prague)
 - 2024- [Divy Kala](https://www.linkedin.com/in/divy-kala), RA
+- 2025- Ritabrata Chakraborty, UG long intern
 
-Graduated Alumni
+Graduated Students
 
+- 2023-25: [Haran Raajesh](https://haran71.github.io/), UG Honors, next: PhD at UT Austin
 - 2022-24: [Kawshik Manikantan](http://kawshikmanikantan.github.io/), Dual degree, with Vineet Gandhi, next: AMD Research internship
-- 2021-24: [Darshan Singh](https://darshansingh11.github.io), RA -> MS Research, next: Google DeepMind India (prev: FastCode.ai)
+- 2021-24: [Darshan Singh](https://darshansingh11.github.io), MS Research, next: Google DeepMind India (prev: FastCode.ai)
 - 2021-24: [Dhruv Srivastava](https://www.linkedin.com/in/dhruvhacks/), MS Research, next: Adobe Research and part-time PhD
 - 2021-24: [Aditya Kumar Singh](https://rodosingh.github.io/), MS Research, next: AMD Research (prev: Microsoft Research internship)
 - 2021-23: [Zeeshan Khan](https://zeeshank95.github.io/), MS Research, with CV Jawahar, next: PhD at Inria Paris
