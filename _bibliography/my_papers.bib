@@ -1,6 +1,5 @@
 
 @inproceedings{DDV2025_Velociti,
-special = {New!},
 info = {Also at CVPR Workshops: VidLLMs, EVAL-FoMo, WiCV, MMFM},
 bibtex_show = {true},
 filtertype = {conference},
@@ -19,7 +18,6 @@ month = {Jun}
 }
 
 @inproceedings{Saravanan2025_BindingID,
-special = {New!},
 bibtex_show = {true},
 filtertype = {workshop},
 preview = {cvprw2025-miv-bindingid.jpg},
@@ -45,7 +43,8 @@ title = {{IdentifyMe: A Challenging Mention Resolution Benchmark for LLMs}},
 abstract = {Recent evaluations of LLMs on coreference resolution have revealed that traditional output formats and evaluation metrics do not fully capture the models' referential understanding. To address this, we introduce IdentifyMe, a new benchmark for mention resolution presented in a multiple-choice question (MCQ) format, commonly used for evaluating LLMs. IdentifyMe features long narratives and employs heuristics to exclude easily identifiable mentions, creating a more challenging task. The benchmark also consists of a curated mixture of different mention types and corresponding entities, allowing for a fine-grained analysis of model performance. We evaluate both closed- and open source LLMs on IdentifyMe and observe a significant performance gap (20-30%) between the state-of-the-art sub-10B open models vs. closed ones. We observe that pronominal mentions, which have limited surface information, are typically much harder for models to resolve than nominal mentions. Additionally, we find that LLMs often confuse entities when their mentions overlap in nested structures. The highest-scoring model, GPT-4o, achieves 81.9% accuracy, highlighting the strong referential capabilities of state-of-the-art LLMs while also indicating room for further improvement.},
 year = {2025},
 booktitle = {Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics (NAACL)},
-month = {May}
+month = {May},
+doi = {10.18653/v1/2025.naacl-short.64}
 }
 
 @inproceedings{Bagad2025_PouringSounds,
@@ -64,7 +63,24 @@ title = {{The Sound of Water: Inferring Physical Properties from Pouring Liquids
 abstract = {We study the connection between audio-visual observations and the underlying physics of a mundane yet intriguing everyday activity: pouring liquids. Given only the sound of liquid pouring into a container, our objective is to automatically infer physical properties such as the liquid level, the shape and size of the container, the pouring rate and the time to fill. To this end, we: (i) show in theory that these properties can be determined from the fundamental frequency (pitch); (ii) train a pitch detection model with supervision from simulated data and visual data with a physics-inspired objective; (iii) introduce a new large dataset of real pouring videos for a systematic study; (iv) show that the trained model can indeed infer these physical properties for real data; and finally, (v) we demonstrate strong generalization to various container shapes, other datasets, and in-the-wild YouTube videos. Our work presents a keen understanding of a narrow yet rich problem at the intersection of acoustics, physics, and learning. It opens up applications to enhance multisensory perception in robotic pouring.},
 year = {2025},
 booktitle = {International Conference on Acoustics, Speech, and Signal Processing (ICASSP)},
-month = {Apr}
+month = {Apr},
+doi = {10.1109/ICASSP49660.2025.10889950}
+}
+
+@inproceedings{AimenWIAI2025_GenCDMLFSL,
+info = {Long version on arXiv},
+bibtex_show = {true},
+filtertype = {conference},
+preview = {isbi2025-gencdmlfsl.jpg},
+pdf = {http://www.cs.toronto.edu/%7Emakarand/papers/ISBI2025-GenCDMLFSL.pdf},
+arxiv = {2309.04462},
+author = {Aroof Aimen and Arsh Verma and Makarand Tapaswi and Krishnan, Narayanan C},
+title = {{Generalized Cross-domain Multi-label Few-shot Learning for Chest X-rays}},
+abstract = {Real-world application of chest X-ray abnormality classification requires dealing with several challenges: (i) limited training data; (ii) training and evaluation sets that are derived from different domains; and (iii) classes that appear during training may have partial overlap with classes of interest during evaluation. To address these challenges, we present an integrated framework called Generalized Cross-Domain Multi-Label Few-Shot Learning (GenCDML-FSL). The framework supports overlap in classes during training and evaluation, cross-domain transfer, adopts meta-learning to learn using few training samples, and assumes each chest X-ray image is either normal or associated with one or more abnormalities. Furthermore, we propose Generalized Episodic Training (GenET), a training strategy that equips models to operate with multiple challenges observed in the GenCDML-FSL scenario. Comparisons with well-established methods such as transfer learning, hybrid transfer learning, and multi-label meta-learning on multiple datasets show the superiority of our approach.},
+year = {2025},
+booktitle = {International Symposium on Biomedical Imaging (ISBI)},
+month = {Apr},
+doi = {10.1109/ISBI60581.2025.10980999}
 }
 
 @inproceedings{Prajneya2025_VideoMemorability,
@@ -74,13 +90,15 @@ preview = {wacv2025-videomem.jpg},
 pdf = {http://www.cs.toronto.edu/%7Emakarand/papers/WACV2025-VideoMemorability.pdf},
 twitter = {https://x.com/vishnusreekr/status/1855584034119905484},
 video = {https://www.youtube.com/watch?v=oS_10WeHiHQ},
+code = {https://github.com/mandalab/SeeingEyeToAI},
 arxiv = {2311.16484},
 author = {Prajneya Kumar* and Eshika Khandelwal* and Makarand Tapaswi and Vishnu Sreekumar},
 title = {{Seeing Eye to AI: Comparing Human Gaze and Model Attention in Video Memorability}},
 abstract = {Understanding what makes a video memorable has important applications in advertising or education technology. Towards this goal, we investigate spatio-temporal attention mechanisms underlying video memorability. Different from previous works that fuse multiple features, we adopt a simple CNN+Transformer architecture that enables analysis of spatio-temporal attention while matching state-of-the-art (SoTA) performance on video memorability prediction. We compare model attention against human gaze fixations collected through a small-scale eye-tracking study where humans perform the video memory task. We uncover the following insights: (i) Quantitative saliency metrics show that our model, trained only to predict a memorability score, exhibits similar spatial attention patterns to human gaze, especially for more memorable videos. (ii) Both, the model and humans, assign greater importance to initial frames in a video. (iii) Panoptic segmentation reveals that both (model and humans) assign a greater share of attention to things and less attention to stuff as compared to their occurrence probability. Thus, our approach captures key spatio-temporal and semantic attention signatures that are relevant for memorability.},
 year = {2025},
 booktitle = {Winter Conference on Applications of Computer Vision (WACV)},
-month = {Feb}
+month = {Feb},
+doi = {10.1109/WACV61041.2025.00209}
 }
 
 @article{Manu2025_SelfRetrieval,
@@ -98,21 +116,6 @@ abstract = {Image captioning systems are unable to generate fine-grained caption
 year = {2025},
 journal = {Transactions on Machine Learning Research (TMLR)},
 month = {Jan}
-}
-
-@inproceedings{AimenWIAI2025_GenCDMLFSL,
-info = {Long version on arXiv},
-bibtex_show = {true},
-filtertype = {conference},
-preview = {isbi2025-gencdmlfsl.jpg},
-pdf = {http://www.cs.toronto.edu/%7Emakarand/papers/ISBI2025-GenCDMLFSL.pdf},
-arxiv = {2309.04462},
-author = {Aroof Aimen and Arsh Verma and Makarand Tapaswi and Krishnan, Narayanan C},
-title = {{Generalized Cross-domain Multi-label Few-shot Learning for Chest X-rays}},
-abstract = {Real-world application of chest X-ray abnormality classification requires dealing with several challenges: (i) limited training data; (ii) training and evaluation sets that are derived from different domains; and (iii) classes that appear during training may have partial overlap with classes of interest during evaluation. To address these challenges, we present an integrated framework called Generalized Cross-Domain Multi-Label Few-Shot Learning (GenCDML-FSL). The framework supports overlap in classes during training and evaluation, cross-domain transfer, adopts meta-learning to learn using few training samples, and assumes each chest X-ray image is either normal or associated with one or more abnormalities. Furthermore, we propose Generalized Episodic Training (GenET), a training strategy that equips models to operate with multiple challenges observed in the GenCDML-FSL scenario. Comparisons with well-established methods such as transfer learning, hybrid transfer learning, and multi-label meta-learning on multiple datasets show the superiority of our approach.},
-year = {2025},
-booktitle = {International Symposium on Biomedical Imaging (ISBI)},
-month = {Apr}
 }
 
 @inproceedings{Manikantan2024_MEI,

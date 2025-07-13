@@ -23,17 +23,17 @@ Due to the overwhelming number of non-personalized email requests, apologies for
 PhD students
 
 - 2024- [Dhruv Srivastava](https://www.linkedin.com/in/dhruvhacks/), part-time with Adobe Research
+- 2025- [K V Narendra]()
 
 Degree students: MS Research / Dual Degree / UG
 
-- 2022- [Eshika Khandelwal](https://esh04.github.io/), Dual degree
 - 2023- [Varun Gupta](https://varungupta31.github.io), MS Research
 - 2023- [Hardik Mittal](https://www.linkedin.com/in/mhardik003), Dual degree, IndiaAI Fellow
 - 2023- [Lakshmipathi Balaji](https://www.linkedin.com/in/lakshmipathi-balaji-a46183218/), Dual degree, IndiaAI Fellow
 - 2023- [Pratyaksh Gautam](https://hi-im-buggy.github.io/), Dual degree, with Vinoo Alluri
 - 2023- [Vedansh Agrawal](https://www.linkedin.com/in/vedansh-agrawal-ab5377289/), Dual degree, with Vinoo Alluri
 - 2024- Shivank Saxena, MS Research
-- 2024- [Adhiraj Deshmukh](https://www.linkedin.com/in/adhi01/), Dual degree, with Vineet Gandhi
+- 2025- [Adhiraj Deshmukh](https://www.linkedin.com/in/adhi01/), Dual degree, with Vineet Gandhi
 - 2025- [Vishesh Saraswat](https://www.linkedin.com/in/vishesh-saraswat/), Dual degree
 - 2025- Ananth Rajesh, UG Honors
 - 2025- Itikela Bhaskar, UG
@@ -41,14 +41,14 @@ Degree students: MS Research / Dual Degree / UG
 External/Project students and Research Assistants (RA)
 
 - 2023- [Manu Gaur](https://manugaurdl.github.io/), RA
-- 2023- [Vishal Mandadi](https://vishal-2000.github.io/), RA with Vladimir Petrik (CTU Prague)
 - 2024- [Divy Kala](https://www.linkedin.com/in/divy-kala), RA
 - 2025- Ritabrata Chakraborty, UG long intern
 
 Graduated Students
 
 - 2023-25: [Haran Raajesh](https://haran71.github.io/), UG Honors, next: PhD at UT Austin
-- 2022-24: [Kawshik Manikantan](http://kawshikmanikantan.github.io/), Dual degree, with Vineet Gandhi, next: AMD Research internship
+- 2022-25: [Eshika Khandelwal](https://esh04.github.io/), Dual degree, next: PhD at Uni Tübingen, Germany
+- 2022-24: [Kawshik Manikantan](http://kawshikmanikantan.github.io/), Dual degree, with Vineet Gandhi, next: Google DeepMind India (prev: AMD internship)
 - 2021-24: [Darshan Singh](https://darshansingh11.github.io), MS Research, next: Google DeepMind India (prev: FastCode.ai)
 - 2021-24: [Dhruv Srivastava](https://www.linkedin.com/in/dhruvhacks/), MS Research, next: Adobe Research and part-time PhD
 - 2021-24: [Aditya Kumar Singh](https://rodosingh.github.io/), MS Research, next: AMD Research (prev: Microsoft Research internship)
@@ -56,6 +56,7 @@ Graduated Students
 
 Other Past Members
 
+- 2023-25: [Vishal Mandadi](https://vishal-2000.github.io/), RA with Vladimir Petrik (CTU Prague), next: MS Robotics at CMU
 - 2024: [Shashwat Singh](https://shashwat1002.github.io/), independent study
 - 2022-24: [Piyush Bagad](https://bpiyush.github.io/), MS -> PhD student with Cees Snoek (UvA), Andrew Zisserman (U. Oxford)
 - 2021-23: [D Naveen Reddy](https://dnaveenr.github.io/), part-time RA, continue: Sensara Technologies
@@ -71,22 +72,23 @@ Other Past Members
 
 I have the pleasure of working with and mentoring wonderful junior ML researchers at Wadhwani AI.
 
+- 2024- [Mauj Mishra](www.linkedin.com/in/mauj-mishra-455b161a4/)
 - 2024- [Yashwardhan Chaudhuri](https://www.linkedin.com/in/yashwardhan-chaudhuri-82056b201)
-- 2023- [Ayush Deva](https://www.linkedin.com/in/ayushdeva/)
 - 2022- [Mayur Arvind](https://www.linkedin.com/in/mayur-arvind-00555b166/)
 - 2022- [Yugam Tiwari](https://www.linkedin.com/in/tiwari-yugam/)
 - 2022- [Harsh Shukla](https://www.linkedin.com/in/harshukla/)
-- 2021- [Yash Khandelwal](https://www.linkedin.com/in/yash12khandelwal)
 - 2021- [Anmol Ojha](https://www.linkedin.com/in/anmolojha15/)
-- 2023-24: [Jatin Agrawal](https://www.linkedin.com/in/jatin-agrawal-20a9a8125/), joined Observe.ai
-- 2022-24: [Ashish Gupta](https://www.linkedin.com/in/ashish-gupta-36934874/), joined Atlys
-- 2022: [Sagnik Mukherjee](https://www.linkedin.com/in/sagnik-mukherjee-465825160/), joined Microsoft
-- 2021-24: [Arsh Verma](https://www.linkedin.com/in/arshverma), joined a Masters program at CMU
-- 2021-22: [Anish Madan](https://anishmadan23.github.io/), joined a Masters program at CMU
-- 2020-22: [Abhishek Maiti](http://abhishekmaiti.com/), joined LinkedIn
-- 2020-21: [Piyush Bagad](https://bpiyush.github.io/), joined a Masters program at UvA
-- 2020-21: [Aditya Sarma](https://adityaas.github.io/), joined a Masters program at Gatech
-- 2020-21: [Mayank Lunayach](https://mayank.lunayach.me/), joined a Masters program at Gatech
+- 2021-25: [Yash Khandelwal](https://www.linkedin.com/in/yash12khandelwal), next: Meta
+- 2023-25: [Ayush Deva](https://www.linkedin.com/in/ayushdeva/), next: Google
+- 2023-24: [Jatin Agrawal](https://www.linkedin.com/in/jatin-agrawal-20a9a8125/), next: Observe.ai
+- 2022-24: [Ashish Gupta](https://www.linkedin.com/in/ashish-gupta-36934874/), next: Atlys
+- 2022: [Sagnik Mukherjee](https://www.linkedin.com/in/sagnik-mukherjee-465825160/), next: Microsoft
+- 2021-24: [Arsh Verma](https://www.linkedin.com/in/arshverma), next: MS at CMU
+- 2021-22: [Anish Madan](https://anishmadan23.github.io/), next: MS at CMU
+- 2020-22: [Abhishek Maiti](http://abhishekmaiti.com/), next: LinkedIn
+- 2020-21: [Piyush Bagad](https://bpiyush.github.io/), next: MS at UvA
+- 2020-21: [Aditya Sarma](https://adityaas.github.io/), next: MS at Gatech
+- 2020-21: [Mayank Lunayach](https://mayank.lunayach.me/), next: MS at Gatech
 
 **Inria Paris, France**:
 
