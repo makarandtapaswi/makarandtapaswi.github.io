@@ -199,6 +199,9 @@ ninja.data = [{
           section: "News",},{id: "news-one-paper-accepted-to-cvpr-2025-on-benchmarking-video-language-models-for-their-ability-to-understand-compositionality-we-propose-a-strict-form-of-video-language-entailment-that-is-amenable-to-modern-vlms-try-it-out-arxiv-huggingface",
           title: 'One paper accepted to CVPR 2025 on benchmarking video-language models for their ability...',
           description: "",
+          section: "News",},{id: "news-thank-you-adobe-research-for-extending-the-research-gift-for-2025",
+          title: 'Thank you Adobe Research for extending the research gift for 2025!',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
