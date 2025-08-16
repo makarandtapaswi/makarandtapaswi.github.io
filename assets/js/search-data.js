@@ -202,6 +202,9 @@ ninja.data = [{
           section: "News",},{id: "news-thank-you-adobe-research-for-extending-the-research-gift-for-2025",
           title: 'Thank you Adobe Research for extending the research gift for 2025!',
           description: "",
+          section: "News",},{id: "news-many-students-graduated-from-our-group-darshan-ms-research-eshika-dual-degree-haran-b-tech-and-co-supervised-students-darshana-ms-research-kawshik-dual-degree-and-prajneya-dual-degree-they-are-off-to-various-industry-research-positions-google-deepmind-adobe-msr-or-phd-programs-us-germany-congratulations-to-all-of-them",
+          title: 'Many students graduated from our group! Darshan (MS Research), Eshika (Dual degree), Haran...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
