@@ -205,6 +205,12 @@ ninja.data = [{
           section: "News",},{id: "news-many-students-graduated-from-our-group-darshan-ms-research-eshika-dual-degree-haran-b-tech-and-co-supervised-students-darshana-ms-research-kawshik-dual-degree-and-prajneya-dual-degree-they-are-off-to-various-industry-research-positions-google-deepmind-adobe-msr-or-phd-programs-us-germany-congratulations-to-all-of-them",
           title: 'Many students graduated from our group! Darshan (MS Research), Eshika (Dual degree), Haran...',
           description: "",
+          section: "News",},{id: "news-happy-to-be-serving-as-area-chair-for-cvpr-2026",
+          title: 'Happy to be serving as Area Chair for CVPR 2026!',
+          description: "",
+          section: "News",},{id: "news-audio-descriptions-ads-make-video-content-accessible-to-blind-and-low-vision-blv-viewers-while-there-is-interest-in-automatic-generation-evaluation-is-challenging-in-our-long-paper-accepted-to-emnlp-2025-we-show-the-subjective-nature-of-ads-and-propose-adqa-to-evaluate-ad-generation-arxiv-soon",
+          title: 'Audio Descriptions (ADs) make video content accessible to blind and low vision (BLV)...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
