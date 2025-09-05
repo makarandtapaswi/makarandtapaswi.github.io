@@ -2,7 +2,7 @@
 layout: home
 title: Home
 permalink: /
-subtitle: <a href='#'>Wadhwani AI</a>, <a href='#'>IIIT Hyderabad</a>
+subtitle: <a href='https://www.wadhwaniai.org/'>Wadhwani AI</a>, <a href='https://cvit.iiit.ac.in/'>IIIT Hyderabad</a>
 
 profile:
   align: right
@@ -24,7 +24,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi! I am a Principal Machine Learning Scientist at [Wadhwani AI](https://www.wadhwaniai.org/), a non-profit on using AI for Social Good, and an Assistant Professor at the [Computer Vision group at IIIT Hyderabad](http://cvit.iiit.ac.in/), India.
+Hi! I am a Principal Machine Learning Scientist at [Wadhwani AI](https://www.wadhwaniai.org/), a non-profit on using AI for Social Good, and an Assistant Professor at the [Computer Vision group at IIIT Hyderabad](https://cvit.iiit.ac.in/), India.
 
 At Wadhwani AI, we are developing AI solutions that create social impact. In particular, I work on several projects in education and MNCH (maternal, newborn, and child health).
 
