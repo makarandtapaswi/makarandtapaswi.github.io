@@ -34,15 +34,16 @@ Degree students: MS Research / Dual Degree / UG
 - 2023- [Vedansh Agrawal](https://www.linkedin.com/in/vedansh-agrawal-ab5377289/), Dual degree, with Vinoo Alluri
 - 2024- Shivank Saxena, MS Research
 - 2025- [Adhiraj Deshmukh](https://www.linkedin.com/in/adhi01/), Dual degree, with Vineet Gandhi
+- 2025- [Venkata Raman](https://vramanrs.com/), MS Research
 - 2025- [Vishesh Saraswat](https://www.linkedin.com/in/vishesh-saraswat/), Dual degree
 - 2025- Ananth Rajesh, UG Honors
-- 2025- Itikela Bhaskar, UG
+- 2026- Itikela Bhaskar, Incoming dual degree
 
 External/Project students and Research Assistants (RA)
 
 - 2023- [Manu Gaur](https://manugaurdl.github.io/), RA
 - 2024- [Divy Kala](https://www.linkedin.com/in/divy-kala), RA
-- 2025- Ritabrata Chakraborty, UG long intern
+- 2025- [Ritabrata Chakraborty](https://www.linkedin.com/in/ritabrata-chakraborty-69b2551b6/), UG long intern
 
 Graduated Students
 
