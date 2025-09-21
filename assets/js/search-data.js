@@ -211,6 +211,12 @@ ninja.data = [{
           section: "News",},{id: "news-audio-descriptions-ads-make-video-content-accessible-to-blind-and-low-vision-blv-viewers-while-there-is-interest-in-automatic-generation-evaluation-is-challenging-in-our-long-paper-accepted-to-emnlp-2025-we-show-the-subjective-nature-of-ads-and-propose-adqa-to-evaluate-ad-generation-arxiv-soon",
           title: 'Audio Descriptions (ADs) make video content accessible to blind and low vision (BLV)...',
           description: "",
+          section: "News",},{id: "news-moved-back-to-india-5-years-ago-lucky-to-work-at-both-institutes-and-have-the-opportunity-to-develop-ai-solutions-of-societal-value-and-mentor-young-researchers",
+          title: 'Moved back to 🇮🇳India 5 years ago. Lucky to work at both institutes...',
+          description: "",
+          section: "News",},{id: "news-our-work-on-layout-guided-image-generation-specifically-for-multiple-subjects-with-multiple-attributes-and-to-reduce-dependence-on-lucky-random-seeds-is-accepted-to-the-transactions-on-graphics-journal-it-will-be-presented-at-siggraph-asia-this-is-our-group-s-first-paper-in-a-graphics-venue-arxiv-soon",
+          title: 'Our work on layout guided image generation, specifically for multiple subjects with multiple...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
