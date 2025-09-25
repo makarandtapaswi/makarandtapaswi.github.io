@@ -34,7 +34,7 @@ Degree students: MS Research / Dual Degree / UG
 - 2023- [Vedansh Agrawal](https://www.linkedin.com/in/vedansh-agrawal-ab5377289/), Dual degree, with Vinoo Alluri
 - 2024- Shivank Saxena, MS Research
 - 2025- [Adhiraj Deshmukh](https://www.linkedin.com/in/adhi01/), Dual degree, with Vineet Gandhi
-- 2025- [Venkata Raman](https://vramanrs.com/), MS Research
+- 2025- [Raman Rayaprolu](https://www.linkedin.com/in/vramanrs/), MS Research
 - 2025- [Vishesh Saraswat](https://www.linkedin.com/in/vishesh-saraswat/), Dual degree
 - 2025- Ananth Rajesh, UG Honors
 - 2026- Itikela Bhaskar, Incoming dual degree
