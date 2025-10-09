@@ -31,7 +31,7 @@ I completed my PhD at the Computer Vision for Human Computer Interaction ([CVHCI
 In a year, I usually review for 4-6 major CV, ML, or NLP conferences and about 3 journal articles.
 Some of the venues I am reviewing for, or have reviewed for in the past include:
 
-- Area Chair: CVPR 2025, ECCV 2024, ACCV 2024, ICCV 2023
+- Area Chair: CVPR 2026, CVPR 2025, ECCV 2024, ACCV 2024, ICCV 2023
 - Journals: IJCV, T-PAMI, T-IP, T-CYB, T-NNLS, T-CSVT, T-MM, ACM TMC, IMAVIS
 - Conferences: CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR, ACL RR, EMNLP, EACL, ACCV, ICMI, AAAI, WACV, ICVGIP, NCVPRIPG
 
@@ -40,6 +40,7 @@ CVPR 2019, ACCV 2020, ECCV 2020, CVPR 2021, ICML 2022
 
 <h4>Research in Media</h4>
 
+- CVIT (the vision research center at IIIT H) had several papers at CVPR 2025, here's a nice round up! [IIIT-H Blog](https://blogs.iiit.ac.in/cvpr-2025/)
 - Our work on predicting emotions of characters and overall movie in a scene at CVPR 2023 has been featured in multiple outlets: [IIIT-H Blog](https://blogs.iiit.ac.in/movies-emotions/), [Times of India](https://timesofindia.indiatimes.com/city/hyderabad/iiit-h-teams-new-model-teaches-machine-to-interpret-human-emotions-using-movies/articleshow/100861890.cms), [Hindu Businessline](https://www.thehindubusinessline.com/info-tech/how-iiit-h-researchers-used-movies-to-make-machines-understand-emotions/article66946218.ece), [Telangana Today](https://telanganatoday.com/iiit-hyderabad-researchers-introduce-new-ml-model-that-teaches-machine-to-interpret-emotions), [Deccan Chronicle](https://www.deccanchronicle.com/science/science/080623/iiit-h-researchers-teach-machines-to-interpret-emotions-using-films.html).
 - Our work on weaving soundtracks for books that won the Brave New Idea Award at ISMIR 2022 has been featured in multiple articles: [IIIT-H Blog](https://blogs.iiit.ac.in/soundtrack-for-books/), [Hindu Businessline](https://www.thehindubusinessline.com/news/music-to-match-the-mood-of-the-book-you-are-reading/article66274355.ece), [Eenadu - Telugu](https://epaper.eenadu.net/Home/Index?date=16%2F12%2F2022&eid=27&pid=2028914).
 - Our work on neonatal anthropometry won the Fast Company's 2021 World Changing Ideas Award! [Article](https://www.fastcompany.com/90626533/this-ai-powered-tech-calculates-a-babys-weight-just-from-a-video) has some factual errors as our work is still in progress.

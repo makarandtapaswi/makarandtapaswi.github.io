@@ -8,7 +8,7 @@ nav_order: 3
 ---
 
 <span style="color: darkred; font-weight: bold;">Note to Prospective Students</span>  
-Thanks for your interest in working with our group. Unfortunately our lab is quite full and I will not be taking any further students till monsoon 2026.
+Thanks for your interest in working with our group. However, our lab is quite full and I will not be taking any further students till monsoon 2026.
 
 <!--I am not looking for any further students till July 2025 (IIIT Monsoon semester).-->
 <!--Thanks for your interest, I am looking for 1 highly motivated MS Research student starting in July 2023 (IIIT Monsoon semester).
@@ -32,7 +32,7 @@ Degree students: MS Research / Dual Degree / UG
 - 2023- [Lakshmipathi Balaji](https://www.linkedin.com/in/lakshmipathi-balaji-a46183218/), Dual degree, IndiaAI Fellow
 - 2023- [Pratyaksh Gautam](https://hi-im-buggy.github.io/), Dual degree, with Vinoo Alluri
 - 2023- [Vedansh Agrawal](https://www.linkedin.com/in/vedansh-agrawal-ab5377289/), Dual degree, with Vinoo Alluri
-- 2024- Shivank Saxena, MS Research
+- 2024- [Shivank Saxena](https://www.linkedin.com/in/shivank-saxena-a42916388/), MS Research
 - 2025- [Adhiraj Deshmukh](https://www.linkedin.com/in/adhi01/), Dual degree, with Vineet Gandhi
 - 2025- [Raman Rayaprolu](https://www.linkedin.com/in/vramanrs/), MS Research
 - 2025- [Vishesh Saraswat](https://www.linkedin.com/in/vishesh-saraswat/), Dual degree
@@ -73,12 +73,14 @@ Other Past Members
 
 I have the pleasure of working with and mentoring wonderful junior ML researchers at Wadhwani AI.
 
+- 2025- [Nidhi Papanai](https://www.linkedin.com/in/nidhi-papanai-a01226245/)
+- 2025- [Vinayak Jha](https://www.linkedin.com/in/vinayakjhaiiitb/)
 - 2024- [Mauj Mishra](www.linkedin.com/in/mauj-mishra-455b161a4/)
-- 2024- [Yashwardhan Chaudhuri](https://www.linkedin.com/in/yashwardhan-chaudhuri-82056b201)
 - 2022- [Mayur Arvind](https://www.linkedin.com/in/mayur-arvind-00555b166/)
 - 2022- [Yugam Tiwari](https://www.linkedin.com/in/tiwari-yugam/)
 - 2022- [Harsh Shukla](https://www.linkedin.com/in/harshukla/)
 - 2021- [Anmol Ojha](https://www.linkedin.com/in/anmolojha15/)
+- 2024-25: [Yashwardhan Chaudhuri](https://www.linkedin.com/in/yashwardhan-chaudhuri-82056b201), next: ResXiv (startup)
 - 2021-25: [Yash Khandelwal](https://www.linkedin.com/in/yash12khandelwal), next: Meta
 - 2023-25: [Ayush Deva](https://www.linkedin.com/in/ayushdeva/), next: Google
 - 2023-24: [Jatin Agrawal](https://www.linkedin.com/in/jatin-agrawal-20a9a8125/), next: Observe.ai
