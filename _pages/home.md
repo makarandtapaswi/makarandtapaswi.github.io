@@ -24,8 +24,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi! I am a Principal Machine Learning Scientist at [Wadhwani AI](https://www.wadhwaniai.org/), a non-profit on using AI for Social Good, and an Assistant Professor at the [Computer Vision group at IIIT Hyderabad](https://cvit.iiit.ac.in/), India.
+Hi! I am a Principal Machine Learning Scientist at [Wadhwani AI](https://www.wadhwaniai.org/), a non-profit on using AI for Social Good, and an Assistant Professor at [CVIT, the Computer Vision group at IIIT Hyderabad](https://cvit.iiit.ac.in/), India.
 
-At Wadhwani AI, we are developing AI solutions that create social impact. In particular, I work on several projects in education and MNCH (maternal, newborn, and child health).
+At Wadhwani AI, we are developing and deploying AI solutions that create social impact in education, health, and agriculture. In particular, I have the privilege to work on and advise multiple projects across all domains.
 
-At IIIT, I continue to work on projects at the intersection of video and language understanding, especially related to analyzing stories.
+At IIIT, I continue to work on projects at the intersection of video and language understanding, especially related to analyzing or generating stories. Thus, [Katha AI](https://katha-ai.github.io/) is a natural name for our research group!
+
