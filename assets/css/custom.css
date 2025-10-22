@@ -1,0 +1,9 @@
+
+.publication-number {
+  color: gray;
+  font-size: 0.66em; /* Slightly smaller than default text */
+  display: block; /* Ensures it takes its own line */
+  margin-bottom: 0.5em; /* Adds some space below the number */
+  text-align: left; /* Centers the number in its column */
+}
+
