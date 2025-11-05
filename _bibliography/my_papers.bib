@@ -1,4 +1,4 @@
-# J5, C47, W13, P2
+# J5, C47, W13, P3
 
 @article{Saxena2025_MALeR,
 special = {New!},
@@ -36,6 +36,21 @@ abstract = {Audio descriptions (ADs) narrate important visual details in movies,
 year = {2025},
 booktitle = {Empirical Methods in Natural Language Processing (EMNLP)},
 month = {Nov}
+}
+
+@article{Khandelwal2025_CoherentAD,
+special = {New!},
+bibtex_show = {true},
+filtertype = {preprint},
+pub_number = {P3},
+preview = {arxiv2510-coherentad.jpg},
+arxiv = {2510.25440},
+author = {Eshika Khandelwal and Junyu Xie and Tengda Han and Max Bain and Arsha Nagrani and Andrew Zisserman and Gül Varol and Makarand Tapaswi},
+title = {{More than a Moment: Towards Coherent Sequences of Audio Descriptions}},
+abstract = {Audio Descriptions (ADs) convey essential on-screen information, allowing visually impaired audiences to follow videos. To be effective, ADs must form a coherent sequence that helps listeners to visualise the unfolding scene, rather than describing isolated moments. However, most automatic methods generate each AD independently, often resulting in repetitive, incoherent descriptions. To address this, we propose a training-free method, CoherentAD, that first generates multiple candidate descriptions for each AD time interval, and then performs auto-regressive selection across the sequence to form a coherent and informative narrative. To evaluate AD sequences holistically, we introduce a sequence-level metric, StoryRecall, which measures how well the predicted ADs convey the ground truth narrative, alongside repetition metrics that capture the redundancy across consecutive AD outputs. Our method produces coherent AD sequences with enhanced narrative understanding, outperforming prior approaches that rely on independent generations.},
+year = {2025},
+month = {Oct},
+journal = {arXiv:2510.25440}
 }
 
 @inproceedings{DDV2025_Velociti,
@@ -149,7 +164,7 @@ doi = {10.1109/WACV61041.2025.00209}
 }
 
 @article{Manu2025_SelfRetrieval,
-info = {Accepted for Journal-to-Conference presentation},
+special = {Presented at ICLR 2026 as part of Journal-to-Conference track},
 bibtex_show = {true},
 filtertype = {journal},
 pub_number = {J4},
@@ -277,8 +292,7 @@ month = {Jun},
 doi = {10.1109/CVPRW63382.2024.00038}
 }
 
-@inproceedings{Darshan2024_FiGCLIP,
-special = {arXiv Preprint},
+@article{Darshan2024_FiGCLIP,
 bibtex_show = {true},
 filtertype = {preprint},
 pub_number = {P2},
@@ -288,6 +302,8 @@ author = {Darshan Singh and Zeeshan Khan and Makarand Tapaswi},
 title = {{FiGCLIP: Fine-Grained CLIP Adaptation via Densely Annotated Videos}},
 abstract = {[coming soon]},
 year = {2024},
+month = {Jan},
+journal = {arXiv:2401.07669}
 }
 
 @inproceedings{Srivastava2023_EmoTx,
@@ -717,7 +733,7 @@ title = {{MovieGraphs: Towards Understanding Human-Centric Situations from Video
 abstract = {There is growing interest in artificial intelligence to build socially intelligent robots. This requires machines to have the ability to read people's emotions, motivations, and other factors that affect behavior. Towards this goal, we introduce a novel dataset called MovieGraphs which provides detailed, graph-based annotations of social situations depicted in movie clips. Each graph consists of several types of nodes, to capture who is present in the clip, their emotional and physical attributes, their relationships (i.e., parent/child), and the interactions between them. Most interactions are associated with topics that provide additional details, and reasons that give motivations for actions. In addition, most interactions and many attributes are grounded in the video with time stamps. We provide a thorough analysis of our dataset, showing interesting common-sense correlations between different social aspects of scenes, as well as across scenes over time. We propose a method for querying videos and text with graphs, and show that: 1) our graphs contain rich and sufficient information to summarize and localize each scene; and 2) subgraphs allow us to describe situations at an abstract level and retrieve multiple semantically relevant situations. We also propose methods for interaction understanding via ordering, and reason understanding. MovieGraphs is the first benchmark to focus on inferred properties of human-centric situations, and opens up an exciting avenue towards socially-intelligent AI agents.},
 year = {2018},
 booktitle = {Conference on Computer Vision and Pattern Recognition (CVPR)},
-month = {Jun.},
+month = {Jun},
 doi = {10.1109/CVPR.2018.00895}
 }
 
@@ -734,7 +750,7 @@ title = {{Now You Shake Me: Towards Automatic 4D Cinema}},
 abstract = {We are interested in enabling automatic 4D cinema by parsing physical and special effects from untrimmed movies. These include effects such as physical interactions, water splashing, light, and shaking, and are grounded to either a character in the scene or the camera. We collect a new dataset referred to as the Movie4D dataset which annotates over 9K effects in 63 movies. We propose a Conditional Random Field model atop a neural network that brings together visual and audio information, as well as semantics in the form of person tracks. Our model further exploits correlations of effects between different characters in the clip as well as across movie threads. We propose effect detection and classification as two tasks, and present results along with ablation studies on our dataset, paving the way towards 4D cinema in everyone's homes.},
 year = {2018},
 booktitle = {Conference on Computer Vision and Pattern Recognition (CVPR)},
-month = {Jun.},
+month = {Jun},
 doi = {10.1109/CVPR.2018.00775}
 }
 
@@ -750,7 +766,7 @@ title = {{Situation Recognition with Graph Neural Networks}},
 abstract = {We address the problem of recognizing situations in images. Given an image, the task is to predict the most salient verb (action), and fill its semantic roles such as who is performing the action, what is the source and target of the action, etc. Different verbs have different roles (e.g. attacking has weapon), and each role can take on many possible values (nouns). We propose a model based on Graph Neural Networks that allows us to efficiently capture joint dependencies between roles using neural networks defined on a graph. Experiments with different graph connectivities show that our approach that propagates information between roles significantly outperforms existing work, as well as multiple baselines. We obtain roughly 3-5% improvement over previous work in predicting the full situation. We also provide a thorough qualitative analysis of our model and influence of different roles in the verbs.},
 year = {2017},
 booktitle = {International Conference on Computer Vision (ICCV)},
-month = {Oct.},
+month = {Oct},
 doi = {10.1109/ICCV.2017.448}
 }
 
@@ -769,7 +785,7 @@ title = {{MovieQA: Understanding Stories in Movies through Question-Answering}},
 abstract = {We introduce the MovieQA dataset which aims to evaluate automatic story comprehension from both video and text. The dataset consists of 14,944 questions about 408 movies with high semantic diversity. The questions range from simpler ``Who'' did ``What'' to ``Whom'', to ``Why'' and ``How'' certain events occurred. Each question comes with a set of five possible answers; a correct one and four deceiving answers provided by human annotators. Our dataset is unique in that it contains multiple sources of information -- video clips, plots, subtitles, scripts, and DVS. We analyze our data through various statistics and methods. We further extend existing QA techniques to show that question-answering with such open-ended semantics is hard. We make this data set public along with an evaluation benchmark to encourage inspiring work in this challenging domain.},
 year = {2016},
 booktitle = {Conference on Computer Vision and Pattern Recognition (CVPR)},
-month = {Jun.},
+month = {Jun},
 doi = {10.1109/CVPR.2016.501}
 }
 
@@ -785,7 +801,7 @@ title = {{Recovering the Missing Link: Predicting Class-Attribute Associations f
 abstract = {Collecting training images for all visual categories is not only expensive but also impractical. Zero-shot learning (ZSL), especially using attributes, offers a pragmatic solution to this problem. However, at test time most attribute-based methods require a full description of attribute associations for each unseen class. Providing these associations is time consuming and often requires domain specific knowledge. In this work, we aim to carry out attribute- based zero-shot classification in an unsupervised manner. We propose an approach to learn relations that couples class embeddings with their corresponding attributes. Given only the name of an unseen class, the learned relationship model is used to automatically predict the class-attribute associations. Furthermore, our model facilitates transferring attributes across data sets without additional effort. Integrating knowledge from multiple sources results in a significant additional improvement in performance. We evaluate on two public data sets: Animals with Attributes and aPascal/aYahoo. Our approach outperforms state-of-the-art methods in both predicting class-attribute associations and unsupervised ZSL by a large margin.},
 year = {2016},
 booktitle = {Conference on Computer Vision and Pattern Recognition (CVPR)},
-month = {Jun.},
+month = {Jun},
 doi = {10.1109/CVPR.2016.643}
 }
 
@@ -800,7 +816,7 @@ title = {{Naming TV Characters by Watching and Analyzing Dialogs}},
 abstract = {Person identification in TV series has been a popular research topic over the last decade. In this area, most approaches either use manually annotated data or extract character supervision from a combination of subtitles and transcripts. However, both approaches have key drawbacks that hinder application of these methods at a large scale -- manual annotation is expensive and transcripts are often hard to obtain. We investigate the topic of automatically labeling all character appearances in TV series using information obtained solely from subtitles. This task is extremely difficult as the dialogs between characters provide very sparse and weakly supervised data. We address these challenges by exploiting recent advances in face descriptors and Multiple Instance Learning methods. We propose methods to create MIL bags and evaluate and discuss several MIL techniques. The best combination achieves an average precision over 80% on three diverse TV series. We demonstrate that only using subtitles provides good results on identifying characters in TV series and wish to encourage the community towards this problem.},
 year = {2016},
 booktitle = {Winter Conference on Applications of Computer Vision (WACV)},
-month = {Mar.},
+month = {Mar},
 doi = {10.1109/WACV.2016.7477560}
 }
 
@@ -815,7 +831,7 @@ title = {{Accio: A Data Set for Face Track Retrieval in Movies Across Age}},
 abstract = {Video face recognition is a very popular task and has come a long way. The primary challenges such as illumination, resolution and pose are well studied through multiple data sets. However there are no video-based data sets dedicated to study the effects of aging on facial appearance. We present a challenging face track data set, Harry Potter Movies Aging Data set (Accio), to study and develop age invariant face recognition methods for videos. Our data set not only has strong challenges of pose, illumination and distractors, but also spans a period of ten years providing substantial variation in facial appearance. We propose two primary tasks: within and across movie face track retrieval; and two protocols which differ in their freedom to use external data. We present baseline results for the retrieval performance using a state-of-the-art face track descriptor. Our experiments show clear trends of reduction in performance as the age gap between the query and database increases. We will make the data set publicly available for further exploration in age-invariant video face recognition.},
 year = {2015},
 booktitle = {International Conference on Multimedia Retrieval (ICMR)},
-month = {Jun.},
+month = {Jun},
 doi = {10.1145/2671188.2749296}
 }
 
@@ -831,7 +847,7 @@ title = {{Book2Movie: Aligning Video scenes with Book chapters}},
 abstract = {Film adaptations of novels often visually display in a few shots what is described in many pages of the source novel. In this paper we present a new problem: to align book chapters with video scenes. Such an alignment facilitates finding differences between the adaptation and the original source, and also acts as a basis for deriving rich descriptions from the novel for the video clips. We propose an efficient method to compute an alignment between book chapters and video scenes using matching dialogs and character identities as cues. A major consideration is to allow the alignment to be non-sequential. Our suggested shortest path based approach deals with the non-sequential alignments and can be used to determine whether a video scene was part of the original book. We create a new data set involving two popular novel-to-film adaptations with widely varying properties and compare our method against other text-to-video alignment baselines. Using the alignment, we present a qualitative analysis of describing the video through rich narratives obtained from the novel.},
 year = {2015},
 booktitle = {Conference on Computer Vision and Pattern Recognition (CVPR)},
-month = {Jun.},
+month = {Jun},
 doi = {10.1109/CVPR.2015.7298792}
 }
 
@@ -878,7 +894,7 @@ title = {{Total Cluster: A person agnostic clustering method for broadcast video
 abstract = {The goal of this paper is unsupervised face clustering in edited video material -- where face tracks arising from different people are assigned to separate clusters, with one cluster for each person. In particular we explore the extent to which faces can be clustered automatically without making an error. This is a very challenging problem given the variation in pose, lighting and expressions that can occur, and the similarities between different people. The novelty we bring is three fold: first, we show that a form of weak supervision is available from the editing structure of the material -- the shots, threads and scenes that are standard in edited video; second, we show that by first clustering within scenes the number of face tracks can be significantly reduced with almost no errors; third, we propose an extension of the clustering method to entire episodes using exemplar SVMs based on the negative training data automatically harvested from the editing structure. The method is demonstrated on multiple episodes from two very different TV series, Scrubs and Buffy. For both series it is shown that we move towards our goal, and also outperform a number of baselines from previous works.},
 year = {2014},
 booktitle = {Indian Conference on Computer Vision, Graphics and Image Processing (ICVGIP)},
-month = {Dec.},
+month = {Dec},
 doi = {10.1145/2683483.2683490}
 }
 
@@ -893,7 +909,7 @@ title = {{Cleaning up after a Face Tracker: False Positive Removal}},
 abstract = {Automatic person identification in TV series has gained popularity over the years. While most of the works rely on using face-based recognition, errors during tracking such as false positive face tracks are typically ignored. We propose a variety of methods to remove false positive face tracks and categorize the methods into confidence- and context-based. We evaluate our methods on a large TV series data set and show that up to 75% of the false positive face tracks are removed at the cost of 3.6% true positive tracks. We further show that the proposed method is general and applicable to other detectors or trackers.},
 year = {2014},
 booktitle = {International Conference on Image Processing (ICIP)},
-month = {Oct.},
+month = {Oct},
 doi = {10.1109/ICIP.2014.7025050}
 }
 
@@ -909,7 +925,7 @@ title = {{A Time Pooled Track Kernel for Person Identification}},
 abstract = {We present a novel method for comparing tracks by means of a time pooled track kernel. In contrast to spatial or feature-space pooling, the track kernel pools base kernel results within tracks over time. It includes as special cases frame-wise classification on the one hand and the normalized sum kernel on the other hand. We also investigate non-Mercer instantiations of the track kernel and obtain good results despite its Gram matrices not being positive semidefinite. Second, the track kernel matrices in general require less memory than single frame kernels, allowing to process larger datasets without resorting to subsampling. Finally, the track kernel formulation allows for very fast testing compared to frame-wise classification which is important in settings where user feedback is obtained and quick iterations of re-training and re-testing are required. We apply our approach to the task of video-based person identification in large scale settings and obtain state-of-the art results.},
 year = {2014},
 booktitle = {Conference on Advanced Video and Signal-based Surveillance (AVSS)},
-month = {Aug.},
+month = {Aug},
 doi = {10.1109/AVSS.2014.6918636}
 }
 
@@ -925,7 +941,7 @@ title = {{StoryGraphs: Visualizing Character Interactions as a Timeline}},
 abstract = {We present a novel way to automatically summarize and represent the storyline of a TV episode by visualizing character interactions as a chart. We also propose a scene detection method that lends itself well to generate over-segmented scenes which is used to partition the video. The positioning of character lines in the chart is formulated as an optimization problem which trades between the aesthetics and functionality of the chart. Using automatic person identification, we present StoryGraphs for 3 diverse TV series encompassing a total of 22 episodes. We define quantitative criteria to evaluate StoryGraphs and also compare them against episode summaries to evaluate their ability to provide an overview of the episode.},
 year = {2014},
 booktitle = {Conference on Computer Vision and Pattern Recognition (CVPR)},
-month = {Jun.},
+month = {Jun},
 doi = {10.1109/CVPR.2014.111}
 }
 
@@ -940,7 +956,7 @@ title = {{Story-based Video Retrieval in TV series using Plot Synopses}},
 abstract = {We present a novel approach to search for plots in the storyline of structured videos such as TV series. To this end, we propose to align natural language descriptions of the videos, such as plot synopses, with the corresponding shots in the video. Guided by subtitles and person identities the alignment problem is formulated as an optimization task over all possible assignments and solved efficiently using dynamic programming. We evaluate our approach on a novel dataset comprising of the complete season 5 of Buffy the Vampire Slayer, and show good alignment performance and the ability to retrieve plots in the storyline.},
 year = {2014},
 booktitle = {International Conference on Multimedia Retrieval (ICMR)},
-month = {Apr.},
+month = {Apr},
 doi = {10.1145/2578726.2578727}
 }
 
@@ -956,7 +972,7 @@ title = {{Semi-supervised Learning with Constraints for Person Identification in
 abstract = {We address the problem of person identification in TV series. We propose a unified learning framework for multi-class classification which incorporates labeled and unlabeled data, and constraints between pairs of features in the training. We apply the framework to train multinomial logistic regression classifiers for multi-class face recognition. The method is completely automatic, as the labeled data is obtained by tagging speaking faces using subtitles and fan transcripts of the videos. We demonstrate our approach on six episodes each of two diverse TV series and achieve state-of-the-art performance.},
 year = {2013},
 booktitle = {Conference on Computer Vision and Pattern Recognition (CVPR)},
-month = {Jun.},
+month = {Jun},
 doi = {10.1109/CVPR.2013.462}
 }
 
@@ -971,7 +987,7 @@ title = {{Contextual Constraints for Person Retrieval in Camera Networks}},
 abstract = {We use contextual constraints for person retrieval in camera networks. We start by formulating a set of general positive and negative constraints on the identities of person tracks in camera networks, such as a person cannot appear twice in the same frame. We then show how these constraints can be used to improve person retrieval. First, we use the constraints to obtain training data in an unsupervised way to learn a general metric that is better suited to discriminate between different people than the Euclidean distance. Second, starting from an initial query track, we enhance the query-set using the constraints to obtain additional positive and negative samples for the query. Third, we formulate the person retrieval task as an energy minimization problem, integrate track scores and constraints in a common framework and jointly optimize the retrieval over all interconnected tracks. We evaluate our approach on the CAVIAR dataset and achieve 22% relative performance improvement in terms of mean average precision over standard retrieval where each track is treated independently.},
 year = {2012},
 booktitle = {Conference on Advanced Video and Signal-based Surveillance (AVSS)},
-month = {Sep.},
+month = {Sep},
 doi = {10.1109/AVSS.2012.28}
 }
 
@@ -987,7 +1003,7 @@ title = {{``Knock! Knock! Who is it?'' Probabilistic Person Identification in TV
 abstract = {We describe a probabilistic method for identifying characters in TV series or movies. We aim at labeling every character appearance, and not only those where a face can be detected. Consequently, our basic unit of appearance is a person track (as opposed to a face track). We model each TV series episode as a Markov Random Field, integrating face recognition, clothing appearance, speaker recognition and contextual constraints in a probabilistic manner. The identification task is then formulated as an energy minimization problem. In order to identify tracks without faces, we learn clothing models by adapting available face recognition results. Within a scene, as indicated by prior analysis of the temporal structure of the TV series, clothing features are combined by agglomerative clustering. We evaluate our approach on the first 6 episodes of The Big Bang Theory and achieve an absolute improvement of 20% for person identification and 12% for face recognition.},
 year = {2012},
 booktitle = {Conference on Computer Vision and Pattern Recognition (CVPR)},
-month = {Jun.},
+month = {Jun},
 doi = {10.1109/CVPR.2012.6247986}
 }
 
@@ -1002,7 +1018,7 @@ title = {{Direct modeling of spoken passwords for text-dependent speaker recogni
 abstract = {Traditional Text-Dependent Speaker Recognition (TDSR) systems model the user-specific spoken passwords with frame-based features such as MFCC and use DTW or HMM type classifiers to handle the variable length of the feature vector sequence. In this paper, we explore a direct modeling of the entire spoken password by a fixed-dimension vector called Compressed Feature Dynamics or CFD. Instead of the usual frame-by-frame feature extraction, the entire password utterance is first modeled by a 2-D Featurogram or FGRAM, which efficiently captures speaker-identity-specific speech dynamics. CFDs are compressed and approximated version of the FGRAMs and their fixed dimension allows the use of simpler classifiers. Overall, the proposed FGRAM-CFD framework provides an efficient and direct model to capture the speaker-identity information well for a TDSR system. As demonstrated in trials on a 344-speaker database, compared to traditional MFCC-based TDSR systems, the FGRAM-CFD framework shows quite encouraging performance at significantly lower complexity.},
 year = {2010},
 booktitle = {International Conference on Acoustics, Speech, and Signal Processing (ICASSP)},
-month = {Mar.},
+month = {Mar},
 }
 
 @inproceedings{Das2008_Audiovisual,
@@ -1016,7 +1032,7 @@ title = {{Audio-Visual Person Authentication with Multiple Visualized-Speech Fea
 abstract = {We present an Audio-visual person authentication system which extracts several novel "Visualized Speech Features" (VSF) from the spoken-password and multiple face profiles using a simple user-interface and combine these features to deliver high performance and resilience against imposter attacks. The spoken password is converted to a string of images formed by several visualized speech features. A compressed form of these VSFs preserves speaker identity in a compact manner. Simulation results on an in-house 210-user AV-user-ID database collected with wide variations of users in real-life office environments demonstrate separable distributions of client and imposter scores (0% EER), while offering low storage and computational complexities compared to conventional AV user-recognition methods.},
 year = {2008},
 booktitle = {Indian Conference on Computer Vision, Graphics and Image Processing (ICVGIP)},
-month = {Dec.},
+month = {Dec},
 doi = {10.1109/ICVGIP.2008.106}
 }
 
@@ -1031,6 +1047,7 @@ author = {Atef Chaudhury and Makarand Tapaswi and Seung Wook Kim and Sanja Fidle
 title = {{The Shmoop Corpus: A Dataset of Stories with Loosely Aligned Summaries}},
 abstract = {Understanding stories is a challenging reading comprehension problem for machines as it requires reading a large volume of text and following long-range dependencies. In this paper, we introduce the Shmoop Corpus: a dataset of 231 stories that are paired with detailed multi-paragraph summaries for each individual chapter (7,234 chapters), where the summary is chronologically aligned with respect to the story chapter. From the corpus, we construct a set of common NLP tasks, including Cloze-form question answering and a simplified form of abstractive summarization, as benchmarks for reading comprehension on stories. We then show that the chronological alignment provides a strong supervisory signal that learning-based methods can exploit leading to significant improvements on these tasks. We believe that the unique structure of this corpus provides an important foothold towards making machine story comprehension more approachable.},
 year = {2019},
+month = {Dec},
 journal = {arXiv:1912.13082}
 }
 
@@ -1058,7 +1075,7 @@ author = {Manuel Martinez and Makarand Tapaswi and Rainer Stiefelhagen},
 title = {{A Closed-form Gradient for the 1D Earth Mover's Distance for Spectral Deep Learning on Biological Data}},
 year = {2016},
 booktitle = {ICML Workshop on Computational Biology (CompBio-ICML16)},
-month = {Jun.},
+month = {Jun},
 }
 
 @inproceedings{Vlastelica2015_MEDIAEVAL,
@@ -1071,7 +1088,7 @@ title = {{KIT at MediaEval 2015 -- Evaluating Visual Cues for Affective Impact o
 abstract = {We present the approach and results of our system on the MediaEval Affective Impact of Movies Task. The challenge involves two primary tasks: affect classification and violence detection. We test the performance of multiple visual features followed by linear SVM classifiers. Inspired by successes in different vision fields, we use (i) GIST features used in scene modeling, (ii) features extracted from a deep convolutional neural network trained on object recognition, and (iii) improved dense trajectory features encoded using Fisher vectors commonly used in action recognition.},
 year = {2015},
 booktitle = {MediaEval2015 Multimedia Benchmark Workshop (MediaEval2015)},
-month = {Sep.},
+month = {Sep},
 }
 
 @inproceedings{Bredin2013_REPERE,
@@ -1085,7 +1102,7 @@ title = {{QCompere @ Repere 2013}},
 abstract = {We describe QCompere consortium submissions to the REPERE 2013 evaluation campaign. The REPERE challenge aims at gathering four communities (face recognition, speaker identification, optical character recognition and named entity detection) towards the same goal: multimodal person recognition in TV broadcast. First, four mono-modal components are introduced (one for each foregoing community) constituting the elementary building blocks of our various submissions. Then, depending on the target modality (speaker or face recognition) and on the task (supervised or unsupervised recognition), four different fusion techniques are introduced: they can be summarized as propagation-, classifier-, rule- or graph-based approaches. Finally, their performance is evaluated on REPERE 2013 test set and their advantages and limitations are discussed.},
 year = {2013},
 booktitle = {Workshop on Speech, Language and Audio in Multimedia (SLAM)},
-month = {Aug.},
+month = {Aug},
 }
 
 @inproceedings{Bredin2012_REPERE,
@@ -1099,7 +1116,7 @@ title = {{Fusion of Speech, Faces and Text for Person Identification in TV Broad
 abstract = {The Repere challenge is a project aiming at the evaluation of systems for supervised and unsupervised multimodal recognition of people in TV broadcast. In this paper, we describe, evaluate and discuss QCompere consortium submissions to the 2012 Repere evaluation campaign dry-run. Speaker identification (and face recognition) can be greatly improved when combined with name detection through video optical character recognition. Moreover, we show that unsupervised multimodal person recognition systems can achieve performance nearly as good as supervised monomodal ones (with several hundreds of identity models).},
 year = {2012},
 booktitle = {Workshop on Information Fusion in Computer Vision for Concept Recognition (held with ECCV 2012) (IFCVCR)},
-month = {Oct.},
+month = {Oct},
 doi = {10.1007/978-3-642-33885-4_39}
 }
 
@@ -1114,7 +1131,7 @@ title = {{KIT at MediaEval2012 - Content-based Genre Classification with Visual 
 abstract = {This paper presents the results of our content–based video genre classification system on the 2012 MediaEval Tagging Task. Our system utilizes several low–level visual cues to achieve this task. The purpose of this evaluation is to assess our content–based system’s performance on the large amount of blip.tv web–videos and high number of genres. The task and corpus are described in detail in [Schmeideke 2012].},
 year = {2012},
 booktitle = {MediaEval2012 Multimedia Benchmark Workshop (MediaEval2012)},
-month = {Oct.},
+month = {Oct},
 }
 
 @inproceedings{Das2008_Multilingual,
@@ -1126,6 +1143,6 @@ title = {{Multilingual spoken-password based user authentication in emerging eco
 abstract = {Mobile phones are playing an important role in changing the socio-economic landscapes of emerging economies like India. A proper voice-based user authentication will help in many new mobile based applications including mobile-commerce and banking. We present our exploration and evaluation of an experimental set-up for user authentication in remote Indian villages using mobile phones and user-selected multilingual spoken passwords. We also present an effective speaker recognition method using a set of novel features called Compressed Feature Dynamics (CFD) which capture the speaker-identity effectively from the speech dynamics contained in the spoken passwords. Early trials demonstrate the effectiveness of the proposed method in handling noisy cell-phone speech. Compared to conventional text-dependent speaker recognition methods, the proposed CFD method delivers competitive performance while significantly reducing storage and computational complexity -- an advantage highly beneficial for cell-phone based deployment of such user authentication systems.},
 year = {2008},
 booktitle = {Workshop on Spoken Language Technology (SLT)},
-month = {Dec.},
+month = {Dec},
 doi = {10.1109/SLT.2008.4777826}
 }

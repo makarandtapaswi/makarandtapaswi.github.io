@@ -143,6 +143,10 @@
   - firstname: ["Antoine"]
     url: https://www.di.ens.fr/~miech/
 
+"nagrani":
+  - firstname: ["Arsha"]
+    url: https://a-nagrani.github.io/
+
 "petrik":
   - firstname: ["Vladimir"]
     url: https://petrikvladimir.github.io/
@@ -228,6 +232,10 @@
 "varma":
   - firstname: ["Vasudeva"]
     url: https://irel.iiit.ac.in/vasu/index.html
+
+"varol":
+  - firstname: ["Gül"]
+    url: https://gulvarol.github.io/
 
 "verma":
   - firstname: ["Arsh"]

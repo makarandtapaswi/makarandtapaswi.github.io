@@ -8,14 +8,13 @@ nav_order: 3
 ---
 
 <span style="color: darkred; font-weight: bold;">Note to Prospective Students</span>  
-Thanks for your interest in working with our group. However, our lab is quite full and I will not be taking any further students till monsoon 2026.
+Thanks for your interest in working with our group. I am looking for 1 highly motivated RA from January 2026 and some IIIT students from Monsoon 2026.
+Filling [this form](https://forms.office.com/r/5ZXsQKv5K0) before sending an email will increase your chances of me replying and will show that you are serious (and have read my website!).
 
 <!--I am not looking for any further students till July 2025 (IIIT Monsoon semester).-->
-<!--Thanks for your interest, I am looking for 1 highly motivated MS Research student starting in July 2023 (IIIT Monsoon semester).
-Reach out to me with your CV and a short statement on the research you would like to carry out.-->
-<!--If you are still applying, please fill [this form](https://forms.office.com/r/5ZXsQKv5K0) before sending an email. It will increase your chances of me replying and will show that you are serious (and have read my website!).-->
+<!--Thanks for your interest, I am looking for 1 highly motivated MS Research student starting in July 2023 (IIIT Monsoon semester).-->
 
-I will also **not be taking any students for short-term or summer internships**.
+I will **not be taking any students for short-term or summer internships**.
 Due to the overwhelming number of non-personalized email requests, apologies for not being able to reply to each one.
 
 **IIIT Hyderabad**
@@ -23,7 +22,7 @@ Due to the overwhelming number of non-personalized email requests, apologies for
 PhD students
 
 - 2024- [Dhruv Srivastava](https://www.linkedin.com/in/dhruvhacks/), part-time with Adobe Research
-- 2025- [K V Narendra]()
+- 2025- K V Narendra
 
 Degree students: MS Research / Dual Degree / UG
 
@@ -41,7 +40,6 @@ Degree students: MS Research / Dual Degree / UG
 
 External/Project students and Research Assistants (RA)
 
-- 2023- [Manu Gaur](https://manugaurdl.github.io/), RA
 - 2024- [Divy Kala](https://www.linkedin.com/in/divy-kala), RA
 - 2025- [Ritabrata Chakraborty](https://www.linkedin.com/in/ritabrata-chakraborty-69b2551b6/), UG long intern
 
@@ -57,6 +55,8 @@ Graduated Students
 
 Other Past Members
 
+- 2023-25 [Manu Gaur](https://manugaurdl.github.io/), RA, next: MS at CMU
+- 2024-25: [Darshana Saravanan](https://darshana1406.github.io/), MS Research with Vineet Gandhi, next: Microsoft Research internship
 - 2023-25: [Vishal Mandadi](https://vishal-2000.github.io/), RA with Vladimir Petrik (CTU Prague), next: MS Robotics at CMU
 - 2024: [Shashwat Singh](https://shashwat1002.github.io/), independent study
 - 2022-24: [Piyush Bagad](https://bpiyush.github.io/), MS -> PhD student with Cees Snoek (UvA), Andrew Zisserman (U. Oxford)
