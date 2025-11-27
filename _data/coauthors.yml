@@ -26,6 +26,10 @@
   - firstname: ["Vineeth N"]
     url: https://www.iith.ac.in/~vineethnb/
 
+"behera":
+  - firstname: ["Gaurav"]
+    url: https://www.linkedin.com/in/gauravbehera/
+
 "bredin":
   - firstname: ["Hervé"]
     url: https://herve.niderb.fr/fastpages/
@@ -147,6 +151,10 @@
   - firstname: ["Arsha"]
     url: https://a-nagrani.github.io/
 
+"narayanan":
+  - firstname: ["P J"]
+    url: https://faculty.iiit.ac.in/~pjn/
+
 "petrik":
   - firstname: ["Vladimir"]
     url: https://petrikvladimir.github.io/
@@ -159,6 +167,10 @@
   - firstname: ["Haran"]
     url: https://haran71.github.io/
 
+"raundhal":
+  - firstname: ["Abhinav"]
+    url: https://www.linkedin.com/in/abhinav-raundhal-2355192a8/
+
 "saravanan":
   - firstname: ["Darshana"]
     url: https://www.linkedin.com/in/darshana1406
@@ -166,6 +178,10 @@
 "sarfraz":
   - firstname: ["Saquib", "M. Saquib"]
     url: https://sites.google.com/site/saquibsarfraz/
+
+"sarvadevabhatla":
+  - firstname: ["Ravi Kiran"]
+    url: https://ravika.github.io/
 
 "saxena":
   - firstname: ["Shivank"]
