@@ -8,8 +8,9 @@ nav_order: 3
 ---
 
 <span style="color: darkred; font-weight: bold;">Note to Prospective Students</span>  
-Thanks for your interest in working with our group. I am looking for 1 highly motivated RA from January 2026 and some IIIT students from Monsoon 2026.
-Filling [this form](https://forms.office.com/r/5ZXsQKv5K0) before sending an email will increase your chances of me replying and will show that you are serious (and have read my website!).
+Thank you everyone for expressing interest. I am closing positions for now while I get back to each of you.
+<!-- Thanks for your interest in working with our group. I am looking for 1 highly motivated RA from January 2026 and some IIIT students from Monsoon 2026.
+Filling [this form](https://forms.office.com/r/5ZXsQKv5K0) before sending an email will increase your chances of me replying and will show that you are serious (and have read my website!). -->
 
 <!--I am not looking for any further students till July 2025 (IIIT Monsoon semester).-->
 <!--Thanks for your interest, I am looking for 1 highly motivated MS Research student starting in July 2023 (IIIT Monsoon semester).-->
