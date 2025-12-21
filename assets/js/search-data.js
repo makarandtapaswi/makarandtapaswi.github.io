@@ -226,7 +226,7 @@ ninja.data = [{
           section: "News",},{id: "news-thanks-to-sony-research-india-for-extending-our-collaboration-on-analyzing-tv-shows-and-creating-shorts",
           title: 'Thanks to Sony Research India for extending our collaboration on analyzing TV shows...',
           description: "",
-          section: "News",},{id: "news-in-another-first-our-amazing-students-extended-their-computer-vision-course-project-on-improving-text-fidelity-in-gaussian-splats-to-a-paper-at-wacv-2026-congrats-abhinav-and-gaurav-arxiv-soon",
+          section: "News",},{id: "news-in-another-first-our-amazing-students-extended-their-computer-vision-course-project-on-improving-text-fidelity-in-gaussian-splats-to-a-paper-at-wacv-2026-congrats-abhinav-and-gaurav-arxiv",
           title: '🎉 In another first, our amazing students extended their Computer Vision course project...',
           description: "",
           section: "News",},{id: "news-had-the-pleasure-of-sharing-our-wadhwani-ai-work-on-oral-reading-fluency-at-the-indian-national-science-academy-insa-royal-society-uk-workshop-linkedin-an-interesting-2-days-immersed-in-thinking-about-the-challenges-and-opportunities-of-ai-from-amazing-speakers-from-india-and-uk",
