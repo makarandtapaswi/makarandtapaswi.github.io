@@ -7,12 +7,11 @@ nav: true
 nav_order: 3
 ---
 
-<span style="color: darkred; font-weight: bold;">Note to Prospective Students</span>  
-Thank you everyone for expressing interest. I am closing positions for now while I get back to each of you.
+<span style="color: darkred; font-weight: bold;">Note to Prospective Students</span>
 <!-- Thanks for your interest in working with our group. I am looking for 1 highly motivated RA from January 2026 and some IIIT students from Monsoon 2026.
 Filling [this form](https://forms.office.com/r/5ZXsQKv5K0) before sending an email will increase your chances of me replying and will show that you are serious (and have read my website!). -->
 
-<!--I am not looking for any further students till July 2025 (IIIT Monsoon semester).-->
+Thanks for your interest in our group, however, I am not looking for any further students till Aug 2026 (IIIT Monsoon semester).
 <!--Thanks for your interest, I am looking for 1 highly motivated MS Research student starting in July 2023 (IIIT Monsoon semester).-->
 
 I will **not be taking any students for short-term or summer internships**.
@@ -23,7 +22,7 @@ Due to the overwhelming number of non-personalized email requests, apologies for
 PhD students
 
 - 2024- [Dhruv Srivastava](https://www.linkedin.com/in/dhruvhacks/), part-time with Adobe Research
-- 2025- K V Narendra
+- 2025- [K V Narendra](https://www.linkedin.com/in/venkata-narendra-kotyada/)
 
 Degree students: MS Research / Dual Degree / UG
 
@@ -33,7 +32,6 @@ Degree students: MS Research / Dual Degree / UG
 - 2023- [Pratyaksh Gautam](https://hi-im-buggy.github.io/), Dual degree, with Vinoo Alluri
 - 2023- [Vedansh Agrawal](https://www.linkedin.com/in/vedansh-agrawal-ab5377289/), Dual degree, with Vinoo Alluri
 - 2024- [Shivank Saxena](https://www.linkedin.com/in/shivank-saxena-a42916388/), MS Research
-- 2025- [Adhiraj Deshmukh](https://www.linkedin.com/in/adhi01/), Dual degree, with Vineet Gandhi
 - 2025- [Raman Rayaprolu](https://www.linkedin.com/in/vramanrs/), MS Research
 - 2025- [Vishesh Saraswat](https://www.linkedin.com/in/vishesh-saraswat/), Dual degree
 - 2025- Ananth Rajesh, UG Honors
@@ -43,6 +41,7 @@ External/Project students and Research Assistants (RA)
 
 - 2024- [Divy Kala](https://www.linkedin.com/in/divy-kala), RA
 - 2025- [Ritabrata Chakraborty](https://www.linkedin.com/in/ritabrata-chakraborty-69b2551b6/), UG long intern
+- 2026- [Akshay Modi](https://www.linkedin.com/in/modi-akshay/), RA
 
 Graduated Students
 
@@ -56,6 +55,7 @@ Graduated Students
 
 Other Past Members
 
+- 2025: [Adhiraj Deshmukh](https://www.linkedin.com/in/adhi01/), Dual degree, with Vineet Gandhi
 - 2023-25 [Manu Gaur](https://manugaurdl.github.io/), RA, next: MS at CMU
 - 2024-25: [Darshana Saravanan](https://darshana1406.github.io/), MS Research with Vineet Gandhi, next: Microsoft Research internship
 - 2023-25: [Vishal Mandadi](https://vishal-2000.github.io/), RA with Vladimir Petrik (CTU Prague), next: MS Robotics at CMU
@@ -70,12 +70,14 @@ Other Past Members
 - 2021-22: [Kartheek Akella](https://asvskartheek.github.io/), with CV Jawahar
 - 2021-22: [Jaidev Shriram](https://jaidevshriram.com/), independent study with Vinoo Alluri, next: MS at UCSD
 
+
 **Wadhwani AI** (not students!):
 
 I have the pleasure of working with and mentoring wonderful junior ML researchers at Wadhwani AI.
 
 - 2025- [Nidhi Papanai](https://www.linkedin.com/in/nidhi-papanai-a01226245/)
 - 2025- [Vinayak Jha](https://www.linkedin.com/in/vinayakjhaiiitb/)
+- 2025- [Siddhi Brahmbhatt](https://www.linkedin.com/in/siddhi-brahmbhatt/)
 - 2024- [Mauj Mishra](www.linkedin.com/in/mauj-mishra-455b161a4/)
 - 2022- [Mayur Arvind](https://www.linkedin.com/in/mayur-arvind-00555b166/)
 - 2022- [Yugam Tiwari](https://www.linkedin.com/in/tiwari-yugam/)
@@ -94,10 +96,12 @@ I have the pleasure of working with and mentoring wonderful junior ML researcher
 - 2020-21: [Aditya Sarma](https://adityaas.github.io/), next: MS at Gatech
 - 2020-21: [Mayank Lunayach](https://mayank.lunayach.me/), next: MS at Gatech
 
+
 **Inria Paris, France**:
 
 - [Pierre-Louis Guhur](https://www.linkedin.com/in/pierre-louis-guhur-51130495/), PhD student with Ivan Laptev and Cordelia Schmid
 - [Anna Kukleva](https://annusha.github.io/), visiting Masters with Ivan Laptev, joined MPII-Saarbrücken as a PhD student
+
 
 **University of Toronto, Canada**:
 
@@ -107,8 +111,10 @@ I have the pleasure of working with and mentoring wonderful junior ML researcher
 - [Jiaman Li](https://lijiaman.github.io/), Masters student with Sanja Fidler, joined USC as a PhD student
 - [Yuhao (Henry) Zhou](https://henryzhou7.github.io/), Bachelor student with Sanja Fidler, joined FAIR as an AI resident
 
+
 **Karlsruhe Institute of Technology, Germany**:
 
 - [Vivek Sharma](https://vivoutlaw.github.io/), PhD student with Rainer Stiefelhagen, joined MIT for a Postdoc
 - [Monica-Laura Haurilet](https://cvhci.anthropomatik.kit.edu/~mhaurile/), Masters student with Rainer Stiefelhagen, joined KIT as a PhD student
 - [Esam Ghaleb](https://www.linkedin.com/in/esamghaleb/), visiting Masters student with Hazim Kemal Ekenel, joined Maastricht Uni as a PhD student
+

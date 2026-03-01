@@ -9,11 +9,12 @@ nav_order: 1
 Hi! I am a Principal Machine Learning Scientist at [Wadhwani AI](https://www.wadhwaniai.org/), a non-profit on using AI for Social Impact, and an Assistant Professor at the [Computer Vision group at IIIT Hyderabad](http://cvit.iiit.ac.in/), India.
 
 I am very interested in using _AI for Social Good_.
-At Wadhwani AI, I work on projects in healthcare and education, a couple are highlighted below.
+At Wadhwani AI, I work on projects across all domains: healthcare, agriculture, and education.
+A couple are highlighted below.
 Millions of newborns in India face a life of prolonged and serious ill-health as they are born with low birth-weight and interventions are missed by the health system.
-We are deploying a video-based neonatal weight estimation approach to identify underweight newborns and monitor their growth using in order to facilitate timely care for those in need.
+We have developed and deployed a video-based neonatal weight estimation approach to identify underweight newborns and monitor their growth in order to facilitate timely care for those in need. We are now extending this for anthropometry of children up to 6 years of age.
 In education, I am working on tools for automated assessment of reading fluency in school children.
-Our model has been deployed in Gujarat and over 3 million assessments have already been conducted for over 2 million children.
+Our model has been deployed in Gujarat and Rajasthan and has been used to assess over 6 million students.
 
 My academic research interests revolve around machine understanding of videos, language, and people.
 I enjoy working with movies and TV series, especially teaching machines about human behavior and analyzing storylines.
@@ -31,7 +32,7 @@ I completed my PhD at the Computer Vision for Human Computer Interaction ([CVHCI
 In a year, I usually review for 4-6 major CV, ML, or NLP conferences and about 3 journal articles.
 Some of the venues I am reviewing for, or have reviewed for in the past include:
 
-- Area Chair: CVPR 2026, CVPR 2025, ECCV 2024, ACCV 2024, ICCV 2023
+- Area Chair: ECCV 2026, CVPR 2026, CVPR 2025, ECCV 2024, ACCV 2024, ICCV 2023
 - Journals: IJCV, T-PAMI, T-IP, T-CYB, T-NNLS, T-CSVT, T-MM, ACM TMC, IMAVIS
 - Conferences: CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR, ACL RR, EMNLP, EACL, ACCV, ICMI, AAAI, WACV, ICVGIP, NCVPRIPG
 

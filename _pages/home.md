@@ -6,7 +6,7 @@ subtitle: <a href='https://www.wadhwaniai.org/'>Wadhwani AI</a>, <a href='https:
 
 profile:
   align: right
-  image: personal/makarand_udaipur.jpg
+  image: personal/makarand_nizamsagar.jpg
   image_circular: false # crops the image to make it circular
   more_info:
 
