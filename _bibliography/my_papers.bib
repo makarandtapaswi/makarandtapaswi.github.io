@@ -1,4 +1,20 @@
-# J5, C49, W13, P3
+# J5, C49, W14, P3
+
+@inproceedings{singh2026srlclip,
+special = {Newly refurbished!},
+bibtex_show = {true},
+filtertype = {workshop},
+pub_number = {W14},
+preview = {cvprw2026-srlclip.jpg},
+arxiv = {2401.07669},
+author = {Darshan Singh and Zeeshan Khan and Makarand Tapaswi},
+title = {{SRL-CLIP: Efficient CLIP Video Adaptation via Structured Semantic Role Labels}},
+abstract = {Adapting CLIP for videos has gained popularity due to its semantic and rich representation. While CLIP is a good starting point, it typically undergoes post-pretraining (contrastive finetuning) on large video narration or caption datasets (e.g., HowTo100M, WebVid2.5M). However, such narrations or captions often lack comprehensive information needed to represent a video holistically. As the learning signal from text is sparse, the visual learning is inefficient and adaptation requires millions of samples to post-pretrain. In this work, we ask: is it possible to efficiently adapt CLIP for general and holistic video understanding? We use videos labeled with structured and dense Semantic Role Labels (SRLs) that capture actions, people or objects, their attributes, adverbs (manner), and location in a structured format representing the entire video in a holistic way. We generate rule-based captions from SRLs and demonstrate that simple contrastive finetuning on a mere 23k video-caption pairs is adequate to learn powerful, transferable representations applicable across a diverse range of video understanding tasks that require varying levels of perceptual granularity. Our adapted CLIP model, SRL-CLIP, exhibits comparable or superior performance on zero-shot text-to-video retrieval compared to state-of-the-art models that possess 4-8x more parameters and are post-pretrained on up to 6000x more data. SRL-CLIP surpasses CLIP on multiple video benchmarks, underscoring the efficient learning and improved representations.},
+year = {2026},
+booktitle = {CVPR Workshop on CV with Small Data (CV4Smalls)},
+month = {Jun},
+doi = {}
+}
 
 @inproceedings{balaji2026cinemec,
 special = {New!},
@@ -15,9 +31,24 @@ month = {Jun},
 doi = {}
 }
 
+@article{ruthardt2026steervit,
+special = {New!},
+bibtex_show = {true},
+filtertype = {preprint},
+pub_number = {P3},
+preview = {arxiv2604-steervit.jpg},
+html = {https://jonaruthardt.github.io/project/SteerViT/},
+code = {https://github.com/manugaurdl/SteerViT},
+arxiv = {2604.02327},
+author = {Jona Ruthardt* and Manu Gaur* and Deva Ramanan and Makarand Tapaswi† and Yuki M Asano†},
+title = {{Steerable Vision Transformers}},
+abstract = {Pretrained Vision Transformers (ViTs) such as DINOv2 and MAE provide generic image features that can be applied to a variety of downstream tasks such as retrieval, classification, and segmentation. However, such representations tend to focus on the most salient visual cues in the image, with no way to direct them toward less prominent concepts of interest. In contrast, Multimodal LLMs can be guided with textual prompts, but the resulting representations tend to be language-centric and lose their effectiveness for generic visual tasks. To address this, we introduce Steerable Visual Representations, a new class of visual representations, whose global and local features can be steered with natural language. While most vision-language models (e.g., CLIP) fuse text with visual features after encoding (late fusion), we inject text directly into the layers of the visual encoder (early fusion) via lightweight cross-attention. We introduce benchmarks for measuring representational steerability, and demonstrate that our steerable visual features can focus on any desired objects in an image while preserving the underlying representation quality. Our method also matches or outperforms dedicated approaches on anomaly detection and personalized object discrimination, exhibiting zero-shot generalization to out-of-distribution tasks.},
+year = {2026},
+month = {Apr},
+journal = {arXiv:2604.02327}
+}
 
 @inproceedings{raundhal2026strings,
-special = {New!},
 bibtex_show = {true},
 filtertype = {conference},
 pub_number = {C48},
@@ -80,7 +111,7 @@ doi = {10.18653/v1/2025.emnlp-main.1199}
 @article{khandelwal2025coherentad,
 bibtex_show = {true},
 filtertype = {preprint},
-pub_number = {P3},
+pub_number = {P2},
 preview = {arxiv2510-coherentad.jpg},
 arxiv = {2510.25440},
 author = {Eshika Khandelwal and Junyu Xie and Tengda Han and Max Bain and Arsha Nagrani and Andrew Zisserman and Gül Varol and Makarand Tapaswi},
@@ -194,7 +225,7 @@ twitter = {https://x.com/vishnusreekr/status/1855584034119905484},
 video = {https://www.youtube.com/watch?v=oS_10WeHiHQ},
 code = {https://github.com/mandalab/SeeingEyeToAI},
 arxiv = {2311.16484},
-author = {Prajneya Kumar* and Eshika Khandelwal* and Makarand Tapaswi and Vishnu Sreekumar},
+author = {Prajneya Kumar* and Eshika Khandelwal* and Makarand Tapaswi† and Vishnu Sreekumar†},
 title = {{Seeing Eye to AI: Comparing Human Gaze and Model Attention in Video Memorability}},
 abstract = {Understanding what makes a video memorable has important applications in advertising or education technology. Towards this goal, we investigate spatio-temporal attention mechanisms underlying video memorability. Different from previous works that fuse multiple features, we adopt a simple CNN+Transformer architecture that enables analysis of spatio-temporal attention while matching state-of-the-art (SoTA) performance on video memorability prediction. We compare model attention against human gaze fixations collected through a small-scale eye-tracking study where humans perform the video memory task. We uncover the following insights: (i) Quantitative saliency metrics show that our model, trained only to predict a memorability score, exhibits similar spatial attention patterns to human gaze, especially for more memorable videos. (ii) Both, the model and humans, assign greater importance to initial frames in a video. (iii) Panoptic segmentation reveals that both (model and humans) assign a greater share of attention to things and less attention to stuff as compared to their occurrence probability. Thus, our approach captures key spatio-temporal and semantic attention signatures that are relevant for memorability.},
 year = {2025},
@@ -330,20 +361,6 @@ year = {2024},
 booktitle = {CVPR Worskhop on Computer Vision for Physiological Measurements (CVPM)},
 month = {Jun},
 doi = {10.1109/CVPRW63382.2024.00038}
-}
-
-@article{singh2024figclip,
-bibtex_show = {true},
-filtertype = {preprint},
-pub_number = {P2},
-preview = {arxiv2401-figclip.jpg},
-arxiv = {2401.07669},
-author = {Darshan Singh and Zeeshan Khan and Makarand Tapaswi},
-title = {{FiGCLIP: Fine-Grained CLIP Adaptation via Densely Annotated Videos}},
-abstract = {[coming soon]},
-year = {2024},
-month = {Jan},
-journal = {arXiv:2401.07669}
 }
 
 @inproceedings{srivastava2023emotx,

@@ -14,6 +14,10 @@
   - firstname: ["Vinoo"]
     url: https://www.vinooalluri.com/
 
+"asano":
+  - firstname: ["Yuki M"]
+    url: https://yukimasano.github.io/
+
 "baeuml":
   - firstname: ["Martin"]
     url: https://scholar.google.com/citations?user=fj3z0DAAAAAJ
@@ -171,9 +175,17 @@
   - firstname: ["Haran"]
     url: https://haran71.github.io/
 
+"ramanan":
+  - firstname: ["Deva"]
+    url: https://www.cs.cmu.edu/~deva/
+
 "raundhal":
   - firstname: ["Abhinav"]
     url: https://www.linkedin.com/in/abhinav-raundhal-2355192a8/
+
+"ruthardt":
+  - firstname: ["Jona"]
+    url: https://jonaruthardt.github.io/
 
 "saravanan":
   - firstname: ["Darshana"]
