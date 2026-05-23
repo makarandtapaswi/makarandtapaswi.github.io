@@ -35,13 +35,15 @@ Degree students: MS Research / Dual Degree / UG
 - 2025- [Raman Rayaprolu](https://www.linkedin.com/in/vramanrs/), MS Research
 - 2025- [Vishesh Saraswat](https://www.linkedin.com/in/vishesh-saraswat/), Dual degree
 - 2025- Ananth Rajesh, UG Honors
-- 2026- Itikela Bhaskar, Incoming dual degree
+- 2026- [Itikela Bhaskar](https://www.linkedin.com/in/itikela-bhaskar/), Dual degree
+- 2026- [Divyanshu Giri](https://www.linkedin.com/in/divyanshugiri007/), Dual degree, with Vineet Gandhi
+- 2026- [Rachit Mehta](https://www.linkedin.com/in/rachit-mehta-936b52318/), UG Honors
 
 External/Project students and Research Assistants (RA)
 
 - 2024- [Divy Kala](https://www.linkedin.com/in/divy-kala), RA
-- 2025- [Ritabrata Chakraborty](https://www.linkedin.com/in/ritabrata-chakraborty-69b2551b6/), UG long intern
 - 2026- [Akshay Modi](https://www.linkedin.com/in/modi-akshay/), RA
+- 2026- [Prasidh Srikumar](https://www.linkedin.com/in/prasidh-srikumar/), RA
 
 Graduated Students
 
@@ -55,6 +57,7 @@ Graduated Students
 
 Other Past Members
 
+- 2025-26: [Ritabrata Chakraborty](https://www.linkedin.com/in/ritabrata-chakraborty-69b2551b6/), UG long intern
 - 2025: [Adhiraj Deshmukh](https://www.linkedin.com/in/adhi01/), Dual degree, with Vineet Gandhi
 - 2023-25 [Manu Gaur](https://manugaurdl.github.io/), RA, next: MS at CMU
 - 2024-25: [Darshana Saravanan](https://darshana1406.github.io/), MS Research with Vineet Gandhi, next: Microsoft Research internship
