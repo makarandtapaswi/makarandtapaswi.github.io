@@ -244,6 +244,9 @@ ninja.data = [{
           section: "News",},{id: "news-one-paper-accepted-to-cvpr-2026-findings-track-on-multimodal-entity-coreference-we-perform-spatio-temporal-grounding-of-entities-across-videos-with-shot-boundaries-and-describe-them-with-consistency-for-video-situation-recognition-arxiv-soon",
           title: 'One paper accepted to CVPR 2026 Findings track on Multimodal Entity Coreference. We...',
           description: "",
+          section: "News",},{id: "news-we-will-be-co-organizing-the-story-level-movie-understanding-amp-amp-audio-description-workshop-slomo-at-eccv-2026-excited-to-contribute-a-challenge-on-audio-descriptions-with-our-evaluation-framework-adqa-published-at-emnlp-2025-more-details-coming-soon",
+          title: 'We will be co-organizing the Story-Level Movie Understanding &amp;amp;amp; Audio Description workshop (SLoMO)...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
