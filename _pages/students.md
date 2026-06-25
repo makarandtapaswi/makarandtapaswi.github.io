@@ -26,12 +26,11 @@ PhD students
 
 Degree students: MS Research / Dual Degree / UG
 
-- 2023- [Varun Gupta](https://varungupta31.github.io), MS Research
+- 2023- [Varun Gupta](https://varungupta31.github.io), MS Research (thesis submitted)
 - 2023- [Hardik Mittal](https://www.linkedin.com/in/mhardik003), Dual degree, IndiaAI Fellow
 - 2023- [Lakshmipathi Balaji](https://www.linkedin.com/in/lakshmipathi-balaji-a46183218/), Dual degree, IndiaAI Fellow
-- 2023- [Pratyaksh Gautam](https://hi-im-buggy.github.io/), Dual degree, with Vinoo Alluri
-- 2023- [Vedansh Agrawal](https://www.linkedin.com/in/vedansh-agrawal-ab5377289/), Dual degree, with Vinoo Alluri
-- 2024- [Shivank Saxena](https://www.linkedin.com/in/shivank-saxena-a42916388/), MS Research
+- 2023- [Vedansh Agrawal](https://www.linkedin.com/in/vedansh-agrawal-ab5377289/), Dual degree, with Vinoo Alluri (thesis submitted)
+- 2024- [Shivank Saxena](https://www.linkedin.com/in/shivank-saxena-a42916388/), MS Research (thesis submitted)
 - 2025- [Raman Rayaprolu](https://www.linkedin.com/in/vramanrs/), MS Research
 - 2025- [Vishesh Saraswat](https://www.linkedin.com/in/vishesh-saraswat/), Dual degree
 - 2025- Ananth Rajesh, UG Honors
@@ -47,6 +46,7 @@ External/Project students and Research Assistants (RA)
 
 Graduated Students
 
+- 2023-26: [Pratyaksh Gautam](https://hi-im-buggy.github.io/), Dual degree, with Vinoo Alluri, next: Tower Research Capital
 - 2023-25: [Haran Raajesh](https://haran71.github.io/), UG Honors, next: PhD at UT Austin
 - 2022-25: [Eshika Khandelwal](https://esh04.github.io/), Dual degree, next: PhD at Uni Tübingen, Germany
 - 2022-24: [Kawshik Manikantan](http://kawshikmanikantan.github.io/), Dual degree, with Vineet Gandhi, next: Google DeepMind India (prev: AMD internship)
@@ -78,14 +78,15 @@ Other Past Members
 
 I have the pleasure of working with and mentoring wonderful junior ML researchers at Wadhwani AI.
 
+- 2026- [Abhijeet Reddy](https://www.linkedin.com/in/abhijeeth-reddy-4a2342258/)
 - 2025- [Nidhi Papanai](https://www.linkedin.com/in/nidhi-papanai-a01226245/)
 - 2025- [Vinayak Jha](https://www.linkedin.com/in/vinayakjhaiiitb/)
 - 2025- [Siddhi Brahmbhatt](https://www.linkedin.com/in/siddhi-brahmbhatt/)
-- 2024- [Mauj Mishra](www.linkedin.com/in/mauj-mishra-455b161a4/)
 - 2022- [Mayur Arvind](https://www.linkedin.com/in/mayur-arvind-00555b166/)
-- 2022- [Yugam Tiwari](https://www.linkedin.com/in/tiwari-yugam/)
 - 2022- [Harsh Shukla](https://www.linkedin.com/in/harshukla/)
-- 2021- [Anmol Ojha](https://www.linkedin.com/in/anmolojha15/)
+- 2021-26: [Anmol Ojha](https://www.linkedin.com/in/anmolojha15/), leading his own projects now!
+- 2024-25: [Mauj Mishra](www.linkedin.com/in/mauj-mishra-455b161a4/), working with other folks
+- 2022-24: [Yugam Tiwari](https://www.linkedin.com/in/tiwari-yugam/), working with other folks
 - 2024-25: [Yashwardhan Chaudhuri](https://www.linkedin.com/in/yashwardhan-chaudhuri-82056b201), next: ResXiv (startup)
 - 2021-25: [Yash Khandelwal](https://www.linkedin.com/in/yash12khandelwal), next: Meta
 - 2023-25: [Ayush Deva](https://www.linkedin.com/in/ayushdeva/), next: Google

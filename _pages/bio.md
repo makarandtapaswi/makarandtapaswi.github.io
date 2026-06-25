@@ -37,7 +37,7 @@ Some of the venues I am reviewing for, or have reviewed for in the past include:
 - Conferences: CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR, ACL RR, EMNLP, EACL, ACCV, ICMI, AAAI, WACV, ICVGIP, NCVPRIPG
 
 I have been recognized as an outstanding reviewer at:  
-CVPR 2019, ACCV 2020, ECCV 2020, CVPR 2021, ICML 2022
+CVPR 2019, ACCV 2020, ECCV 2020, CVPR 2021, ICML 2022, ICML 2026
 
 <h4>Research in Media</h4>
 
