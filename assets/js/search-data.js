@@ -250,8 +250,8 @@ ninja.data = [{
           section: "News",},{id: "news-congratulations-to-darshan-and-zeeshan-for-winning-the-best-paper-award-at-the-cv-with-small-data-workshop-at-cvpr-2026-read-more-about-our-work-on-efficient-adaptation-of-clip-for-videos-using-semantic-role-labels",
           title: 'Congratulations to Darshan and Zeeshan for winning the 🏆 Best Paper Award at...',
           description: "",
-          section: "News",},{id: "news-our-work-on-steering-visual-representations-is-accepted-to-eccv-2026-read-more-about-this-vision-first-paradigm-on-arxiv-or-manu-s-twitter-x-thread",
-          title: 'Our work on Steering Visual Representations is accepted to ECCV 2026! Read more...',
+          section: "News",},{id: "news-our-work-on-steering-visual-representations-is-accepted-to-eccv-2026-as-a-long-oral-read-more-about-this-vision-first-paradigm-on-arxiv-or-manu-s-twitter-x-thread",
+          title: 'Our work on Steering Visual Representations is accepted to ECCV 2026 as a...',
           description: "",
           section: "News",},{
         id: 'social-email',
