@@ -1,8 +1,24 @@
-# J6, C52, W14, P2
+# J6, C52, W14, P3
+
+@article{gupta2026otat,
+special = {New!},
+bibtex_show = {true},
+filtertype = {preprint},
+pub_number = {P3},
+preview = {arxiv2026-otat.jpg},
+html = {https://katha-ai.github.io/projects/otat/},
+arxiv = {2607.03738},
+author = {Varun Gupta and Vineet Gandhi and Makarand Tapaswi},
+title = {{Attending to Multimodal Generation One Token at a Time}},
+abstract = {Multimodal large language models (MLLMs) generate responses autoregressively, integrating visual and linguistic information in an evolving context. Prior work on interpretability has focused on individual layers and circuits (where), leaving the token-level dynamics of multimodal computation during generation (when) underexplored. We address this gap and study attention shifts as per semantic role; tracking model attention to image, text, instruction, and previously generated tokens, One Token at a Time (OTaT). We introduce multimodal tasks that require explicit switching between visual and textual context within a single response. Across two mainstream model families and four open-weight MLLMs of varying sizes, we establish consistent patterns: attention to image peaks at tokens requiring image-derived information, instruction tokens are revisited during task transitions, and attention to previously generated tokens increases as the generation progresses. Causal attention blocking interventions validate the functional role of these trends. We profile model behavior under disrupted attention and observe responses falling back to language priors, or exhibiting cross-modal leakage, denial, or recovery. Finally, informed of the attention dynamics through our novel analysis, we propose a simple test-time intervention to boost attention to the relevant modality at the right time, significantly improving multimodal task performance.},
+year = {2026},
+month = {July},
+journal = {arXiv:2607.03738}
+}
 
 @inproceedings{ruthardt2026steervit,
-special = {New!},
-info = {Also at CVPRW26: CV-in-the-Wild},
+special = {New! Long Oral presentation},
+info = {Also at CVPRW26: CV-in-the-Wild; GCPR Nectar track},
 bibtex_show = {true},
 filtertype = {conference},
 pub_number = {C52},
@@ -12,6 +28,7 @@ twitter = {https://x.com/gaur_manu/status/2042613292967833785},
 code = {https://github.com/manugaurdl/SteerViT},
 html = {https://jonaruthardt.github.io/project/SteerViT/},
 arxiv = {2604.02327},
+media = {ML Honk Substack|https://mlhonk.substack.com/p/63-steerable-visual-representations},
 author = {Jona Ruthardt* and Manu Gaur* and Deva Ramanan and Makarand Tapaswi† and Yuki M Asano†},
 title = {{Steerable Vision Transformers}},
 abstract = {Pretrained Vision Transformers (ViTs) such as DINOv2 and MAE provide generic image features that can be applied to a variety of downstream tasks such as retrieval, classification, and segmentation. However, such representations tend to focus on the most salient visual cues in the image, with no way to direct them toward less prominent concepts of interest. In contrast, Multimodal LLMs can be guided with textual prompts, but the resulting representations tend to be language-centric and lose their effectiveness for generic visual tasks. To address this, we introduce Steerable Visual Representations, a new class of visual representations, whose global and local features can be steered with natural language. While most vision-language models (e.g., CLIP) fuse text with visual features after encoding (late fusion), we inject text directly into the layers of the visual encoder (early fusion) via lightweight cross-attention. We introduce benchmarks for measuring representational steerability, and demonstrate that our steerable visual features can focus on any desired objects in an image while preserving the underlying representation quality. Our method also matches or outperforms dedicated approaches on anomaly detection and personalized object discrimination, exhibiting zero-shot generalization to out-of-distribution tasks.},
@@ -21,7 +38,6 @@ month = {Sep}
 }
 
 @inproceedings{chakraborty2026andhadhun,
-special = {New!},
 bibtex_show = {true},
 filtertype = {conference},
 pub_number = {C51},
@@ -38,14 +54,13 @@ month = {Jul}
 }
 
 @article{bagad2026pouringpami,
-special = {New!},
 info = {Extended version of the ICASSP paper},
 bibtex_show = {true},
 filtertype = {journal},
 pub_number = {J6},
 preview = {icassp2025-pouringsounds.jpg},
 arxiv = {2411.11222},
-project = {https://bpiyush.github.io/pouring-water-website/},
+html = {https://bpiyush.github.io/pouring-water-website/},
 author = {Piyush Bagad and Makarand Tapaswi and Cees G M Snoek and Andrew Zisserman},
 title = {{The Sound of Water: Inferring Physical Properties from Pouring Liquids}},
 abstract = {We study the connection between audio observations and the underlying physics of a mundane yet intriguing everyday activity: pouring liquids. Given only the sound of liquid pouring into a container, our objective is to automatically infer physical properties such as the liquid level, the shape and size of the container, the pouring rate and the time to fill. To this end, we: (i) show in theory that these properties can be determined from the fundamental frequency (pitch); (ii) train a pitch detection model with supervision from simulated data and visual data with a physics-inspired objective; (iii) introduce a new large dataset of real pouring videos for a systematic study; (iv) show that the trained model can indeed infer these physical properties for real data; and finally, (v) we demonstrate strong generalization to various container shapes, other datasets, and in-the-wild YouTube videos. Our work presents a keen understanding of a narrow yet rich problem at the intersection of acoustics, physics, and learning. It opens up applications to enhance multisensory perception in robotic pouring.},
@@ -55,18 +70,19 @@ doi = {10.1109/TPAMI.2026.3690989}
 }
 
 @inproceedings{deshmukh2026casimproved,
-special = {New!},
 bibtex_show = {true},
 filtertype = {conference},
 pub_number = {C50},
 preview = {spcom2026-casimproved.jpg},
 pdf = {https://storage.googleapis.com/katha-ai-publications/SPCOM2026-ImpCAS.pdf},
+code = {http://github.com/adhiraj2001/CAS-pp},
 author = {Adhiraj Deshmukh and Makarand Tapaswi and Vineet Gandhi},
 title = {{Character-aware Subtitling through Improved Alignment and Diverse Priors}},
 abstract = {Subtitles are essential for accessibility and global dissemination of video content, yet conventional formats often omit critical cues such as speaker identities. Character-Aware Subtitling (CAS) aims to address this gap, however, existing approaches are limited by the absence of public checkpoints, weak pipeline coordination leading to detrimental performance, and insufficient failure analysis. This work presents a systematic study of subtitling pipelines, demonstrating that improved transcript–speech alignment substantially enhances downstream performance, achieving state-of-the-art results on the LLR dataset by 2.77% DER-point zero-shot, and by 4.78% DER-point after VAD finetuning. In addition, we propose design refinements, adopt open, out-of-the-box model alternatives, and introduce a scalable method for curating diverse character priors, thereby improving the robustness and replicability of CAS.},
 year = {2026},
 booktitle = {International Conference on Signal Processing and Communications (SPCOM)},
-month = {Jul}
+month = {Jul},
+doi = {10.1109/SPCOM71105.2026.11622921}
 }
 
 @inproceedings{balaji2026cinemec,
@@ -77,13 +93,15 @@ pub_number = {C49},
 preview = {cvprf2026-cinemec.jpg},
 pdf = {https://storage.googleapis.com/katha-ai-publications/CVPRF2026-CineMEC.pdf},
 html = {https://katha-ai.github.io/projects/cinemec/},
+code = {https://github.com/katha-ai/CineMEC-CVPRF2026},
 arxiv = {2604.23173},
 author = {Balaji Darur and Amanmeet Garg and Makarand Tapaswi},
 title = {{One Identity, Many Roles: Multimodal Entity Coreference for Enhanced Video Situation Recognition}},
 abstract = {Videos tell stories through evolving interactions between entities, yet models still struggle to capture "who did what to whom, with what, how, and where" across time. Video Situation Recognition (VidSitu) addresses this through a structured prediction task over actions and event role pairs with descriptive captions. On the other hand, the recurrence of entities in different roles or appearances shapes the narrative itself, making their consistent identification crucial for coherent understanding. Linking the VidSitu task to entity continuity reveals a natural synergy between visual grounding and captioning, where visual clusters and captions describe the same entity and complement each other. To this end, we introduce CineMEC, a multi-stage approach that addresses Multimodal Entity Coreference (MEC) for VidSitu by unifying event role mention groups with visual clusters of entities. Evaluations on the extended VidSitu dataset demonstrate significant improvements in captioning and entity-level coreference metrics as well as the model's ability to ground entities consistently throughout video, all without explicit grounding supervision during training.},
 year = {2026},
 booktitle = {Conference on Computer Vision and Pattern Recognition, Findings Track (CVPRF)},
-month = {Jun}
+month = {Jun},
+doi = {}
 }
 
 @inproceedings{singh2026srlclip,
@@ -94,6 +112,7 @@ pub_number = {W14},
 preview = {cvprw2026-srlclip.jpg},
 pdf = {https://storage.googleapis.com/katha-ai-publications/CVPRW2026-SRLCLIP.pdf},
 arxiv = {2401.07669},
+media = {Times of India|https://timesofindia.indiatimes.com/city/hyderabad/iiit-h-researchers-win-honours-at-cvpr-2026-for-3d-ai-advances/articleshow/132293863.cms;Deccan Chronicle|https://www.deccanchronicle.com/southern-states/telangana/dsp-seniority-dispute-high-court-gives-telangana-government-final-chance-to-state-stand-1969948},
 author = {Darshan Singh and Zeeshan Khan and Makarand Tapaswi},
 title = {{SRL-CLIP: Efficient CLIP Video Adaptation via Structured Semantic Role Labels}},
 abstract = {Adapting CLIP for videos has gained popularity due to its semantic and rich representation. While CLIP is a good starting point, it typically undergoes post-pretraining (contrastive finetuning) on large video narration or caption datasets (e.g., HowTo100M, WebVid2.5M). However, such narrations or captions often lack comprehensive information needed to represent a video holistically. As the learning signal from text is sparse, the visual learning is inefficient and adaptation requires millions of samples to post-pretrain. In this work, we ask: is it possible to efficiently adapt CLIP for general and holistic video understanding? We use videos labeled with structured and dense Semantic Role Labels (SRLs) that capture actions, people or objects, their attributes, adverbs (manner), and location in a structured format representing the entire video in a holistic way. We generate rule-based captions from SRLs and demonstrate that simple contrastive finetuning on a mere 23k video-caption pairs is adequate to learn powerful, transferable representations applicable across a diverse range of video understanding tasks that require varying levels of perceptual granularity. Our adapted CLIP model, SRL-CLIP, exhibits comparable or superior performance on zero-shot text-to-video retrieval compared to state-of-the-art models that possess 4-8x more parameters and are post-pretrained on up to 6000x more data. SRL-CLIP surpasses CLIP on multiple video benchmarks, underscoring the efficient learning and improved representations.},

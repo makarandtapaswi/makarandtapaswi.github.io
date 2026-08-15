@@ -34,6 +34,7 @@ Degree students: MS Research / Dual Degree / UG
 - 2025- [Raman Rayaprolu](https://www.linkedin.com/in/vramanrs/), MS Research
 - 2025- [Vishesh Saraswat](https://www.linkedin.com/in/vishesh-saraswat/), Dual degree
 - 2025- Ananth Rajesh, UG Honors
+- 2026- [Vinay Nakkina](https://www.linkedin.com/in/vinay-n-194040247/), MS by Research (part-time with industry)
 - 2026- [Itikela Bhaskar](https://www.linkedin.com/in/itikela-bhaskar/), Dual degree
 - 2026- [Divyanshu Giri](https://www.linkedin.com/in/divyanshugiri007/), Dual degree, with Vineet Gandhi
 - 2026- [Rachit Mehta](https://www.linkedin.com/in/rachit-mehta-936b52318/), UG Honors
