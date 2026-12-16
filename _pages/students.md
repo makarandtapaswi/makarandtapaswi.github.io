@@ -15,26 +15,25 @@ Thanks for your interest in our group, however, I am not looking for any further
 <!--Thanks for your interest, I am looking for 1 highly motivated MS Research student starting in July 2023 (IIIT Monsoon semester).-->
 
 I will **not be taking any students for short-term or summer internships**.
-Due to the overwhelming number of non-personalized email requests, apologies for not being able to reply to each one.
+Due to the overwhelming number of email requests, apologies for not being able to reply to each one.
 
 **IIIT Hyderabad**
 
 PhD students
 
 - 2024- [Dhruv Srivastava](https://www.linkedin.com/in/dhruvhacks/), part-time with Adobe Research
-- 2025- [K V Narendra](https://www.linkedin.com/in/venkata-narendra-kotyada/)
+- 2025- [K V Narendra](https://kvn-257.github.io/)
 
 Degree students: MS Research / Dual Degree / UG
 
-- 2023- [Varun Gupta](https://varungupta31.github.io), MS Research (thesis submitted)
 - 2023- [Hardik Mittal](https://www.linkedin.com/in/mhardik003), Dual degree, IndiaAI Fellow
-- 2023- [Lakshmipathi Balaji](https://www.linkedin.com/in/lakshmipathi-balaji-a46183218/), Dual degree, IndiaAI Fellow
-- 2023- [Vedansh Agrawal](https://www.linkedin.com/in/vedansh-agrawal-ab5377289/), Dual degree, with Vinoo Alluri (thesis submitted)
+- 2023- [Lakshmipathi Balaji](https://www.linkedin.com/in/lakshmipathi-balaji-a46183218/), Dual degree, IndiaAI Fellow (thesis submitted)
 - 2024- [Shivank Saxena](https://www.linkedin.com/in/shivank-saxena-a42916388/), MS Research (thesis submitted)
 - 2025- [Raman Rayaprolu](https://www.linkedin.com/in/vramanrs/), MS Research
 - 2025- [Vishesh Saraswat](https://www.linkedin.com/in/vishesh-saraswat/), Dual degree
-- 2025- Ananth Rajesh, UG Honors
+- 2025- [Ananth Rajesh](https://scholar.google.com/citations?user=oHjg31YAAAAJ&hl=en), UG Honors
 - 2026- [Vinay Nakkina](https://www.linkedin.com/in/vinay-n-194040247/), MS by Research (part-time with industry)
+- 2026- [Arpita](), MS by Research
 - 2026- [Itikela Bhaskar](https://www.linkedin.com/in/itikela-bhaskar/), Dual degree
 - 2026- [Divyanshu Giri](https://www.linkedin.com/in/divyanshugiri007/), Dual degree, with Vineet Gandhi
 - 2026- [Rachit Mehta](https://www.linkedin.com/in/rachit-mehta-936b52318/), UG Honors
@@ -44,9 +43,12 @@ External/Project students and Research Assistants (RA)
 - 2024- [Divy Kala](https://www.linkedin.com/in/divy-kala), RA
 - 2026- [Akshay Modi](https://www.linkedin.com/in/modi-akshay/), RA
 - 2026- [Prasidh Srikumar](https://www.linkedin.com/in/prasidh-srikumar/), RA
+- 2026- [Saeshwaran Murugan](https://www.linkedin.com/in/saeshwaran/), RA
 
 Graduated Students
 
+- 2023-26: [Vedansh Agrawal](https://www.linkedin.com/in/vedansh-agrawal-ab5377289/), Dual degree, with Vinoo Alluri
+- 2023-26: [Varun Gupta](https://varungupta31.github.io), MS Research, next: MSRI internship
 - 2023-26: [Pratyaksh Gautam](https://hi-im-buggy.github.io/), Dual degree, with Vinoo Alluri, next: Tower Research Capital
 - 2023-25: [Haran Raajesh](https://haran71.github.io/), UG Honors, next: PhD at UT Austin
 - 2022-25: [Eshika Khandelwal](https://esh04.github.io/), Dual degree, next: PhD at Uni Tübingen, Germany

@@ -7,6 +7,7 @@ nav: true
 nav_order: 6
 ---
 
+- 2027 Spring: Computer Vision (co-teaching with [Charu Sharma](https://charusharma.org/)).
 - 2026 Spring: Computer Vision (co-teaching with [Charu Sharma](https://charusharma.org/)).
 - 2026 [DFL](https://dfl.iiit.ac.in/) Online, [Minor in ML](https://dfl.iiit.ac.in/programs/minor/mml): Computer Vision (co-teaching with [Raghavendra GS](https://raghavendrags.github.io/)).
 - 2025 Spring: Computer Vision (co-teaching with [Ravi Kiran Sarvadevabhatla](https://ravika.github.io/)).
