@@ -257,7 +257,7 @@ ninja.data = [{
           title: 'Our work on Steering Visual Representations is accepted to ECCV 2026 as a...',
           description: "",
           section: "News",},{id: "news-three-new-preprints-1-efficient-inference-time-scaling-for-flow-based-t2i-models-arxiv-2-time-aware-generation-of-audio-descriptions-arxiv-and-3-label-free-recovery-of-temporal-structure-in-mllms-arxiv",
-          title: 'Three new preprints! (1) Efficient inference-time scaling for flow-based T2I models arXiv, (2)...',
+          title: 'Three new preprints! (1) Efficient inference-time scaling for flow-based T2I models (arXiv), (2)...',
           description: "",
           section: "News",},{
         id: 'social-email',
